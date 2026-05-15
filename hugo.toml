@@ -45,6 +45,7 @@ enableGitInfo = false
   email = 'prefuspa@gmail.com'
   company_name = 'PREFUSPA VIVA S.L.'
   cif = 'B10843001'
+  googleTagManagerID = 'GTM-NGBLTR85'
   [params.address]
     street = 'Príncipe, 25'
     city = 'Vall de Laguar'
