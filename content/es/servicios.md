@@ -16,26 +16,19 @@ scope:
   intro: "Llevamos años haciendo lo mismo todos los días: la estructura de madera y los cerramientos, es decir, el esqueleto de la casa y los muros, la cubierta y el aislamiento que la separan del exterior. Lo hacemos con nuestra gente y en nuestro taller."
   modes:
     - label: "Tiny houses de madera"
+      image: "/images/home/render-house.webp"
       name: "Si es una tiny house, la llevamos entera"
       content: |
         Una tiny house, un estudio en el jardín, una construcción apoyada sobre pilares o pilotes metálicos que no necesita cimentación de hormigón. Cuando no hace falta arquitecto ni trabajos de albañilería, lo hacemos de principio a fin: lo diseñamos, lo fabricamos en taller y lo montamos en tu parcela. Un solo interlocutor de principio a fin.
     - label: "Viviendas ecológicas de madera"
+      image: "/images/services/eco-houses.webp"
       name: "Si es una vivienda, trabajamos con tu arquitecto"
       content: |
-        Una casa con arquitecto y licencia de obra la levantan varios oficios: quien firma el cálculo de estructura, quien hace la cimentación, quien enluce las paredes y pone los suelos. Nosotros nos ocupamos de la estructura de madera y de los cerramientos, y encajamos con el resto del equipo sin que tengas que hacer de intermediario. Nosotros prefabricamos toda la estructura de madera y la montamos, con fechas y presupuestos claros desde el principio.
+        Una casa con arquitecto y licencia de obra la levantan varios oficios: quien firma el cálculo de estructura, quien hace la cimentación, quien enluce las paredes y pone los suelos. Nosotros prefabricamos toda la estructura de madera y los cerramientos, y los montamos en tu parcela con fechas y presupuestos claros desde el principio. Encajamos con el resto del equipo sin que tengas que hacer de intermediario.
   note: "¿Es una vivienda y todavía no tienes arquitecto ni constructora? Escríbenos y te presentamos a gente con la que trabajamos habitualmente por aquí. Empezar por nosotros es una forma perfectamente normal de empezar."
   cta:
     text: "Cuéntanos qué tienes en mente"
     url: "/contacto/"
-services:
-  title: "Nuestros servicios"
-  intro: "Cada proyecto tiene su camino. Estos son los nuestros."
-  items:
-    - name: "Tiny houses de madera"
-      image: "/images/home/render-house.webp"
-    - name: "Viviendas ecológicas de madera"
-      image: "/images/services/eco-houses.webp"
-  cta_text: "¿Tienes un terreno y una idea? Con eso nos basta para empezar. Cuéntanos tu proyecto y te preparamos una propuesta sin compromiso."
 prefab:
   subtitle: "Tu proyecto comienza aquí"
   title: "Prefabricado no significa estándar"

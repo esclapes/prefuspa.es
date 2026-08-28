@@ -25,56 +25,42 @@
 </section>
 {{ end }}
 
-{{/* Scope: what we do and how we work with others */}}
+{{/* ─────────────────────────────────────────────────────────────────
+     TEMPORAL — comparación A/B de estilo de tarjeta.
+     Fusiona lo que antes eran dos secciones (scope + parrilla de fotos):
+     ahora el mismo contenido, con foto, renderizado con dos pieles.
+     Al elegir una: dejar un solo pase del bucle, borrar .ab-marker
+     y la piel descartada en _services.scss.
+     ───────────────────────────────────────────────────────────────── */}}
 {{ with .Params.scope }}
-<section class="section section--highlight section--scope">
+{{ $s := . }}
+{{ range $skin := slice "cream" "photo" }}
+<section class="section section--scope{{ if eq $skin "cream" }} section--highlight{{ end }}">
   <div class="container">
-    <h2>{{ .title }}</h2>
-    {{ with .intro }}<p class="section__intro">{{ . }}</p>{{ end }}
-    {{ with .modes }}
-    <div class="scope-grid">
+    <p class="ab-marker">Opción {{ if eq $skin "cream" }}A · caja crema con acento{{ else }}B · ficha de foto{{ end }}</p>
+    <h2>{{ $s.title }}</h2>
+    {{ with $s.intro }}<p class="section__intro">{{ . }}</p>{{ end }}
+    {{ with $s.modes }}
+    <div class="cat-grid">
       {{ range . }}
-      <article class="scope-card">
-        {{ with .label }}<span class="scope-card__label">{{ . }}</span>{{ end }}
-        <h3>{{ .name }}</h3>
-        <div class="scope-card__body">{{ .content | markdownify }}</div>
+      <article class="cat-card cat-card--{{ $skin }}">
+        {{ with .image }}<img src="{{ . }}" alt="" loading="lazy">{{ end }}
+        <div class="cat-card__text">
+          {{ with .label }}<span class="cat-card__label">{{ . }}</span>{{ end }}
+          <h3>{{ .name }}</h3>
+          <div class="cat-card__body">{{ .content | markdownify }}</div>
+        </div>
       </article>
       {{ end }}
     </div>
     {{ end }}
-    {{ with .note }}
-    <p class="scope-note">{{ . }}</p>
-    {{ end }}
-    {{ with .cta }}
+    {{ with $s.note }}<p class="scope-note">{{ . }}</p>{{ end }}
+    {{ with $s.cta }}
     <p class="section__cta"><a href="{{ .url }}" class="btn btn--primary">{{ .text }}</a></p>
     {{ end }}
   </div>
 </section>
 {{ end }}
-
-{{/* Services Grid */}}
-{{ with .Params.services }}
-<section class="section section--services">
-  <div class="container">
-    <h2>{{ .title }}</h2>
-    <p class="section__intro">{{ .intro }}</p>
-    <div class="services-grid">
-      {{ range .items }}
-      <div class="service-card">
-        {{ with .image }}
-        <img src="{{ . }}" alt="" loading="lazy">
-        {{ else }}
-        <div class="placeholder-image" style="aspect-ratio: 4/3;"></div>
-        {{ end }}
-        <h3>{{ .name }}</h3>
-      </div>
-      {{ end }}
-    </div>
-    {{ with .cta_text }}
-    <p class="section__cta">{{ . }}</p>
-    {{ end }}
-  </div>
-</section>
 {{ end }}
 
 {{/* Prefab info */}}

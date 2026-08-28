@@ -16,26 +16,19 @@ scope:
   intro: "We have spent years doing the same thing every day: the timber structure and the building envelope — the frame of the house, plus the walls, roof and insulation that separate it from the outside. Our own team, our own workshop."
   modes:
     - label: "Timber tiny houses"
+      image: "/images/home/render-house.webp"
       name: "If it is a tiny house, we handle all of it"
       content: |
         A tiny house, a garden studio, a build resting on posts or steel piles that needs no concrete foundation. When there is no architect and no bricklaying involved, we take it from start to finish: we design it, build it in our workshop and assemble it on your plot. One person to talk to, from start to finish.
     - label: "Timber eco homes"
+      image: "/images/services/eco-houses.webp"
       name: "If it is a house, we work with your architect"
       content: |
-        A home with an architect and a building permit takes several trades: whoever signs off the structural calculations, whoever pours the foundations, whoever renders the walls and lays the floors. We take care of the timber structure and the envelope, and we fit in with the rest of the team so you never have to play middleman. We prefabricate the whole timber structure and assemble it on site, with clear dates and costs from the start.
+        A home with an architect and a building permit takes several trades: whoever signs off the structural calculations, whoever pours the foundations, whoever renders the walls and lays the floors. We prefabricate the whole timber structure and the envelope, and assemble it on your plot with clear dates and costs from the start. We fit in with the rest of the team so you never have to play middleman.
   note: "Planning a full house and you have no architect or builder yet? Write to us and we will introduce you to people we work with regularly around here. Starting with us is a perfectly normal way to start."
   cta:
     text: "Tell us what you have in mind"
     url: "/en/contact/"
-services:
-  title: "Our services"
-  intro: "Every project has its own path. These are ours."
-  items:
-    - name: "Timber tiny houses"
-      image: "/images/home/render-house.webp"
-    - name: "Timber eco homes"
-      image: "/images/services/eco-houses.webp"
-  cta_text: "Have you got a plot and an idea? That is all we need to get started. Tell us about your project and we will prepare a no-obligation proposal."
 prefab:
   subtitle: "Your project starts here"
   title: "Prefab homes: faster, smarter, greener"
