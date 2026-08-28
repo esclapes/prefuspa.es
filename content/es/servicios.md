@@ -4,7 +4,11 @@ translationKey: "services"
 description: "Casas de madera y paja a medida, prefabricados modulares y tiny houses entre Alicante y Valencia. Descubre cómo trabajamos."
 layout: servicios
 type: page
-hero_text: "Desde una casa familiar hasta una tiny house para tu parcela: diseñamos, fabricamos e instalamos viviendas de madera y paja adaptadas a tu vida."
+video:
+  src: "/images/services/timelapse-montaje-casa-madera.mp4"
+  poster: "/images/services/timelapse-montaje-poster.webp"
+lead: |
+  Desde una casa familiar hasta una tiny house para tu parcela.<br>**Diseñamos, fabricamos y montamos** viviendas de madera y paja adaptadas a tu vida.
 about:
   title: "Casas de madera, hechas aquí"
   content: |

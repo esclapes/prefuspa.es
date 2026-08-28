@@ -4,7 +4,11 @@ translationKey: "services"
 description: "Cases ecològiques, prefabricats de fusta i palla, i tiny houses. Construcció sostenible entre Alacant i València, des de La Vall de Laguar."
 layout: servicios
 type: page
-hero_text: "Cases prefabricades de fusta i palla, dissenyades per a viure bé i respectar l'entorn. Des de bungalous acollidors fins a residències familiars."
+video:
+  src: "/images/services/timelapse-montaje-casa-madera.mp4"
+  poster: "/images/services/timelapse-montaje-poster.webp"
+lead: |
+  Des d'una casa familiar fins a una tiny house per a la teua parcel·la.<br>**Dissenyem, fabriquem i muntem** vivendes de fusta i palla adaptades a la teua vida.
 about:
   title: "Cases de fusta, fetes ací"
   content: |

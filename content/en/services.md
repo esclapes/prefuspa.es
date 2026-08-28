@@ -4,7 +4,11 @@ translationKey: "services"
 description: "Custom eco homes, modular prefab buildings and tiny houses between Alicante and Valencia, Spain. Sustainable construction with wood and straw."
 layout: servicios
 type: page
-hero_text: "From a family home to a tiny house for your plot: we design, manufacture and install wood-and-straw homes tailored to your life."
+video:
+  src: "/images/services/timelapse-montaje-casa-madera.mp4"
+  poster: "/images/services/timelapse-montaje-poster.webp"
+lead: |
+  From a family home to a tiny house for your plot.<br>We **design, build and assemble** timber and straw homes shaped around the way you live.
 about:
   title: "Timber homes, built here"
   content: |

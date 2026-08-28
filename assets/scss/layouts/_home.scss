@@ -244,6 +244,10 @@
     background: $color-black url('/images/home/hero-photo.webp') center / cover no-repeat;
     border-radius: $radius-lg;
   }
+
+  .hero-video--page {
+    background-image: url('/images/services/timelapse-montaje-poster.webp');
+  }
 }
 
 // ── Bloque de párrafo destacado ──────────────────────────────────────

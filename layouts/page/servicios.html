@@ -1,17 +1,37 @@
 {{ define "main" }}
 
-{{/* Hero */}}
-<section class="hero hero--page">
-  <div class="container hero--split">
-    <div class="hero__content">
-      <h1>{{ .Title }}</h1>
-      {{ with .Params.hero_text }}<p>{{ . }}</p>{{ end }}
-    </div>
-    <div class="hero__image">
-      <img src="/images/services/hero-services.webp" alt="{{ .Title }}" loading="eager">
+{{/* HERO DE VÍDEO — mismo modelo que la home: timelapse de un montaje real */}}
+<section class="hero-video-band">
+  <div class="container">
+    <div class="hero-video hero-video--page">
+      <video
+        class="hero-video__media"
+        autoplay muted loop playsinline
+        preload="metadata"
+        poster="{{ .Params.video.poster }}"
+        aria-label="{{ .Title }}">
+        <source src="{{ .Params.video.src }}" type="video/mp4">
+      </video>
+      <div class="hero-video__scrim"></div>
+      <div class="hero-video__content">
+        <div class="hero-video__inner">
+          <div class="hero-video__heading">
+            <h1>{{ .Title }}</h1>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
+
+{{/* Párrafo de entrada, en blanco para alternar con el about */}}
+{{ with .Params.lead }}
+<section class="section section--lead section--highlight">
+  <div class="container lead">
+    {{ . | markdownify }}
+  </div>
+</section>
+{{ end }}
 
 {{/* About section */}}
 {{ with .Params.about }}
