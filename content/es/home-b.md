@@ -13,7 +13,7 @@ hero_cta:
 video:
   src: "/images/home/video-prefuspa.mp4"
 lead_intro: |
-  Hacemos casas con **madera y paja**: materiales de siempre, ingeniería de ahora, hechas para **durar generaciones**.<br>Las fabricamos en nuestro taller de La Vall de Laguar. [Descubre cómo lo hacemos](/servicios/).
+  Materiales de siempre, ingeniería de ahora: casas hechas para **durar generaciones**.<br>Las fabricamos en nuestro taller de La Vall de Laguar. [Descubre cómo lo hacemos](/servicios/).
 values:
   title: "Construimos diferente porque vivir bien importa"
   items:
