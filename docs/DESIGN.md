@@ -146,8 +146,13 @@ El ancho sube **a la vez** que la fuente a propósito: así la línea se queda e
 75 caracteres en escritorio, que es el techo de lo cómodo de leer. Si ensanchas la caja
 sin subir el cuerpo, la línea se alarga y cuesta seguirla.
 
-**Usa negritas dentro.** Sin titular que oriente, las negritas son los únicos puntos de
-entrada del bloque. Dos o tres por párrafo: a partir de ahí dejan de destacar nada.
+**Usa negritas dentro, y solo sobre características.** Sin titular que oriente, las
+negritas son los únicos puntos de entrada del bloque, así que tienen que resumirlo al
+saltar de una a otra. Van en **hechos concretos** —materiales, comportamiento, alcance,
+plazos— y **nunca en giros retóricos**: «lo que más se nota» o «no vuelve al hormigón» son
+buena prosa, pero en negrita no dicen nada de la casa. Ese marco humano se deja en
+redonda; la negrita es para lo que el lector podría anotar. Dos o tres por párrafo: a
+partir de ahí dejan de destacar nada.
 
 ### Comparar dos estilos
 

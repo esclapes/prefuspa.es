@@ -30,7 +30,7 @@ values:
       name: "Eficiencia sin renuncias"
       description: "Facturas energéticas mínimas, confort térmico todo el año y un diseño que se adapta a tu forma de vivir. Sin compromisos."
 lead_bio: |
-  Lo que no se ve de una casa así es **lo que más se nota**.<br>El aire es más limpio porque ningún material suelta tóxicos, y la casa **regula la humedad y la temperatura de forma natural**.<br>Quien ha vivido en una casa de madera y paja **no vuelve al hormigón**.
+  Lo que no se ve de una casa así es lo que más se nota.<br>**Aire interior limpio** porque ningún material suelta tóxicos, y una casa que **regula la humedad y la temperatura de forma natural**.<br>Quien ha vivido en una casa de madera y paja no vuelve al hormigón.
 testimonials:
   title: "Lo que dicen quienes ya viven en sus casas"
 final_cta:
