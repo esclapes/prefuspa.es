@@ -17,11 +17,13 @@ scope:
   modes:
     - label: "Tiny houses de fusta"
       image: "/images/home/render-house.webp"
+      alt: "Tiny house de fusta il·luminada al capvespre, amb les portes de vidre obertes al jardí"
       name: "Si és una tiny house, la fem sencera"
       content: |
         Una tiny house, un estudi al jardí, una construcció damunt de pilars o pilots metàl·lics que no necessita fonamentació de formigó. Quan no fa falta arquitecte ni treballs de paleta, la fem de cap a cap: la dissenyem, la fabriquem al taller i la muntem a la teua parcel·la. Un sol interlocutor de cap a cap.
     - label: "Vivendes ecològiques de fusta"
-      image: "/images/services/eco-houses.webp"
+      image: "/images/services/timber-frame.webp"
+      alt: "Estructura de fusta d'una vivenda muntada damunt de la fonamentació, amb la serra al fons"
       name: "Si és una vivenda, treballem amb el teu arquitecte"
       content: |
         Una casa amb arquitecte i llicència d'obra la fan diversos oficis: qui signa el càlcul d'estructura, qui fa la fonamentació, qui enlluïx les parets i posa els sòls. Nosaltres prefabriquem tota l'estructura de fusta i els tancaments, i els muntem a la teua parcel·la amb dates i pressupostos clars des del principi. Encaixem amb la resta de l'equip sense que hages de fer d'intermediari.

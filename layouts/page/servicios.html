@@ -35,7 +35,7 @@
     <div class="cat-grid">
       {{ range . }}
       <article class="cat-card">
-        {{ with .image }}<img src="{{ . }}" alt="" loading="lazy">{{ end }}
+        {{ if .image }}<img src="{{ .image }}" alt="{{ .alt }}" loading="lazy">{{ end }}
         <div class="cat-card__text">
           {{ with .label }}<span class="cat-card__label">{{ . }}</span>{{ end }}
           <h3>{{ .name }}</h3>

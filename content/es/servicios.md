@@ -17,11 +17,13 @@ scope:
   modes:
     - label: "Tiny houses de madera"
       image: "/images/home/render-house.webp"
+      alt: "Tiny house de madera iluminada al anochecer, con las puertas de cristal abiertas al jardín"
       name: "Si es una tiny house, la llevamos entera"
       content: |
         Una tiny house, un estudio en el jardín, una construcción apoyada sobre pilares o pilotes metálicos que no necesita cimentación de hormigón. Cuando no hace falta arquitecto ni trabajos de albañilería, lo hacemos de principio a fin: lo diseñamos, lo fabricamos en taller y lo montamos en tu parcela. Un solo interlocutor de principio a fin.
     - label: "Viviendas ecológicas de madera"
-      image: "/images/services/eco-houses.webp"
+      image: "/images/services/timber-frame.webp"
+      alt: "Estructura de madera de una vivienda montada sobre su cimentación, con la sierra al fondo"
       name: "Si es una vivienda, trabajamos con tu arquitecto"
       content: |
         Una casa con arquitecto y licencia de obra la levantan varios oficios: quien firma el cálculo de estructura, quien hace la cimentación, quien enluce las paredes y pone los suelos. Nosotros prefabricamos toda la estructura de madera y los cerramientos, y los montamos en tu parcela con fechas y presupuestos claros desde el principio. Encajamos con el resto del equipo sin que tengas que hacer de intermediario.
