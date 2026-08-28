@@ -11,7 +11,7 @@ intro:
   content: |
     We build homes with wood and straw — materials that have worked for centuries, now combined with modern engineering to create houses that breathe, regulate their own temperature naturally and last for generations.
 
-    We work out of our own workshop in the Vall de Laguar, in the hills behind Dénia, and we build between Alicante and Valencia. If you want to see how it actually works — what we do, what your architect does and how long it takes — [we explain it here](/en/services/).
+    We work out of our own workshop in La Vall de Laguar, in the hills behind Dénia, and we build between Alicante and Valencia. If you want to see how it actually works — what we do, what your architect does and how long it takes — [we explain it here](/en/services/).
 video:
   src: "/images/home/video-prefuspa.mp4"
 services:

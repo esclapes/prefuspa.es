@@ -262,9 +262,9 @@
   // texto suele ser un nodo suelto dentro del div. La tipografía va en el
   // contenedor, no en `p`, o no se aplica nada.
   .lead {
-    // Centrado, así que la medida baja un poco: a 1.8rem la línea queda
-    // en ~67 caracteres, que es donde el texto centrado sigue leyéndose bien.
-    max-width: 60rem;
+    // 77rem supera el ancho útil del container (72rem tras el padding),
+    // así que en la práctica el bloque llena la caja de punta a punta.
+    max-width: 77rem;
     margin-inline: auto;
     text-align: center;
 

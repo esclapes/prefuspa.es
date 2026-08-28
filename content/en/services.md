@@ -8,7 +8,7 @@ hero_text: "From a family home to a tiny house for your plot: we design, manufac
 about:
   title: "Timber homes, built here"
   content: |
-    We design, build and assemble houses with a timber structure and straw insulation from our own workshop in the Vall de Laguar, in the hills behind Dénia. We take on projects between Alicante and Valencia — roughly an hour's drive in either direction.
+    We design, build and assemble houses with a timber structure and straw insulation from our own workshop in La Vall de Laguar, in the hills behind Dénia. We take on projects between Alicante and Valencia — roughly an hour's drive in either direction.
 
     No two projects are alike, and no two plots are either. Before we propose anything we look at the land, the orientation and the way you live. What changes from one commission to the next is how much of the build we take on, and you will know that from day one.
 scope:

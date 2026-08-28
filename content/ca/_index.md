@@ -1,7 +1,7 @@
 ---
 title: "Cases de fusta i palla entre Alacant i València"
 translationKey: "home"
-description: "Cases prefabricades de fusta i palla entre Alacant i València. Bioconstrucció sostenible des de la Vall de Laguar."
+description: "Cases prefabricades de fusta i palla entre Alacant i València. Bioconstrucció sostenible des de La Vall de Laguar."
 hero_subtitle: "La teua llar, feta d'allò que la terra ens dona"
 hero_cta:
   text: "Parlem del teu projecte"
@@ -11,7 +11,7 @@ intro:
   content: |
     Fem cases amb fusta i palla. Així de senzill i així de revolucionari. Són materials que fa segles que demostren que funcionen, però ara els combinem amb enginyeria moderna per a fer vivendes que respiren, regulen la temperatura de manera natural i duren generacions.
 
-    Treballem des del nostre taller de la Vall de Laguar i muntem entre Alacant i València. Si vols veure com es fa —què posem nosaltres, què posa el teu arquitecte i en quins terminis—, [t'ho contem amb detall](/ca/serveis/).
+    Treballem des del nostre taller de La Vall de Laguar i muntem entre Alacant i València. Si vols veure com es fa —què posem nosaltres, què posa el teu arquitecte i en quins terminis—, [t'ho contem amb detall](/ca/serveis/).
 video:
   src: "/images/home/video-prefuspa.mp4"
 services:

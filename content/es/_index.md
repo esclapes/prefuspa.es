@@ -11,7 +11,7 @@ intro:
   content: |
     Hacemos casas con madera y paja. Así de simple y así de revolucionario. Son materiales que llevan siglos demostrando que funcionan, pero ahora los combinamos con ingeniería moderna para crear viviendas que respiran, regulan su temperatura de forma natural y duran generaciones.
 
-    Trabajamos desde nuestro taller en la Vall de Laguar y montamos entre Alicante y Valencia. Si quieres ver cómo se hace —qué ponemos nosotros, qué pone tu arquitecto y en qué plazos—, [te lo contamos en detalle](/servicios/).
+    Trabajamos desde nuestro taller en La Vall de Laguar y montamos entre Alicante y Valencia. Si quieres ver cómo se hace —qué ponemos nosotros, qué pone tu arquitecto y en qué plazos—, [te lo contamos en detalle](/servicios/).
 video:
   src: "/images/home/video-prefuspa.mp4"
 services:

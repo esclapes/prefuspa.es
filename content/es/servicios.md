@@ -8,7 +8,7 @@ hero_text: "Desde una casa familiar hasta una tiny house para tu parcela: diseñ
 about:
   title: "Casas de madera, hechas aquí"
   content: |
-    Diseñamos, fabricamos y montamos casas con estructura de madera y aislamiento de paja desde nuestro taller de la Vall de Laguar, en el interior de la Marina Alta. Trabajamos entre Alicante y Valencia: más o menos una hora de camino en cada dirección.
+    Diseñamos, fabricamos y montamos casas con estructura de madera y aislamiento de paja desde nuestro taller de La Vall de Laguar, en el interior de la Marina Alta. Trabajamos entre Alicante y Valencia: más o menos una hora de camino en cada dirección.
 
     No hay dos proyectos iguales, ni dos parcelas iguales. Antes de proponerte nada miramos el terreno, la orientación y cómo vives. Lo que cambia de un encargo a otro es hasta dónde llegamos nosotros, y eso lo tienes claro desde el primer día.
 scope:

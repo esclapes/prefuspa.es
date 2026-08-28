@@ -48,7 +48,7 @@ enableGitInfo = false
   googleTagManagerID = 'GTM-NGBLTR85'
   [params.address]
     street = 'Príncipe, 25'
-    city = 'Vall de Laguar'
+    city = 'La Vall de Laguar'
     region = 'Alicante'
     postalCode = '03791'
     country = 'ES'

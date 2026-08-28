@@ -39,7 +39,7 @@ y suena a "no eres nuestro caso ideal, pero bueno".
 
 Son **dos datos distintos** y hay que mantenerlos separados:
 
-- **Dónde estamos**: taller en la Vall de Laguar, en el interior de la Marina Alta, cerca de Dénia.
+- **Dónde estamos**: taller en La Vall de Laguar, en el interior de la Marina Alta, cerca de Dénia.
 - **Hasta dónde vamos**: **entre Alicante y Valencia**, más o menos una hora de camino en cada dirección.
 
 **Nunca "toda la provincia de Alicante"** — no es creíble. Y tampoco solo "la Marina Alta":

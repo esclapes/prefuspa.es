@@ -10,5 +10,5 @@ intro: |
 destination:
   title: "Estamos en la Marina Alta, trabajamos entre Alicante y Valencia"
   content: |
-    Nuestro taller está en la Vall de Laguar, en el interior de la Marina Alta, y montamos proyectos entre Alicante y Valencia: más o menos una hora de camino en cada dirección. La estructura y los cerramientos de madera los levanta siempre nuestro equipo, del taller al montaje en tu parcela.
+    Nuestro taller está en La Vall de Laguar, en el interior de la Marina Alta, y montamos proyectos entre Alicante y Valencia: más o menos una hora de camino en cada dirección. La estructura y los cerramientos de madera los levanta siempre nuestro equipo, del taller al montaje en tu parcela.
 ---

@@ -1,14 +1,14 @@
 ---
 title: "Com construïm la teua casa de fusta"
 translationKey: "services"
-description: "Cases ecològiques, prefabricats de fusta i palla, i tiny houses. Construcció sostenible entre Alacant i València, des de la Vall de Laguar."
+description: "Cases ecològiques, prefabricats de fusta i palla, i tiny houses. Construcció sostenible entre Alacant i València, des de La Vall de Laguar."
 layout: servicios
 type: page
 hero_text: "Cases prefabricades de fusta i palla, dissenyades per a viure bé i respectar l'entorn. Des de bungalous acollidors fins a residències familiars."
 about:
   title: "Cases de fusta, fetes ací"
   content: |
-    Dissenyem, fabriquem i muntem cases amb estructura de fusta i aïllament de palla des del nostre taller de la Vall de Laguar, a l'interior de la Marina Alta. Treballem entre Alacant i València: més o menys una hora de camí en cada direcció.
+    Dissenyem, fabriquem i muntem cases amb estructura de fusta i aïllament de palla des del nostre taller de La Vall de Laguar, a l'interior de la Marina Alta. Treballem entre Alacant i València: més o menys una hora de camí en cada direcció.
 
     No hi ha dos projectes iguals, ni dues parcel·les iguals. Abans de proposar-te res mirem el terreny, l'orientació i com vius. El que canvia d'un encàrrec a un altre és fins on arribem nosaltres, i això ho tens clar des del primer dia.
 scope:

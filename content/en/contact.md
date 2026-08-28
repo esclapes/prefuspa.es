@@ -10,5 +10,5 @@ intro: |
 destination:
   title: "Building eco homes between Alicante and Valencia"
   content: |
-    Our workshop is in the Vall de Laguar, in the hills behind Dénia, and we take on projects between Alicante and Valencia — roughly an hour's drive in either direction. The timber structure and the envelope are always built by our own team, from the workshop to the day we assemble it on your plot.
+    Our workshop is in La Vall de Laguar, in the hills behind Dénia, and we take on projects between Alicante and Valencia — roughly an hour's drive in either direction. The timber structure and the envelope are always built by our own team, from the workshop to the day we assemble it on your plot.
 ---
