@@ -25,25 +25,16 @@
 </section>
 {{ end }}
 
-{{/* ─────────────────────────────────────────────────────────────────
-     TEMPORAL — comparación A/B de estilo de tarjeta.
-     Fusiona lo que antes eran dos secciones (scope + parrilla de fotos):
-     ahora el mismo contenido, con foto, renderizado con dos pieles.
-     Al elegir una: dejar un solo pase del bucle, borrar .ab-marker
-     y la piel descartada en _services.scss.
-     ───────────────────────────────────────────────────────────────── */}}
+{{/* Categorías: qué hacemos y cómo trabajamos en cada tipo de proyecto */}}
 {{ with .Params.scope }}
-{{ $s := . }}
-{{ range $skin := slice "cream" "photo" }}
-<section class="section section--scope{{ if eq $skin "cream" }} section--highlight{{ end }}">
+<section class="section section--highlight section--scope">
   <div class="container">
-    <p class="ab-marker">Opción {{ if eq $skin "cream" }}A · caja crema con acento{{ else }}B · ficha de foto{{ end }}</p>
-    <h2>{{ $s.title }}</h2>
-    {{ with $s.intro }}<p class="section__intro">{{ . }}</p>{{ end }}
-    {{ with $s.modes }}
+    <h2>{{ .title }}</h2>
+    {{ with .intro }}<p class="section__intro">{{ . }}</p>{{ end }}
+    {{ with .modes }}
     <div class="cat-grid">
       {{ range . }}
-      <article class="cat-card cat-card--{{ $skin }}">
+      <article class="cat-card">
         {{ with .image }}<img src="{{ . }}" alt="" loading="lazy">{{ end }}
         <div class="cat-card__text">
           {{ with .label }}<span class="cat-card__label">{{ . }}</span>{{ end }}
@@ -54,13 +45,12 @@
       {{ end }}
     </div>
     {{ end }}
-    {{ with $s.note }}<p class="scope-note">{{ . }}</p>{{ end }}
-    {{ with $s.cta }}
+    {{ with .note }}<p class="scope-note">{{ . }}</p>{{ end }}
+    {{ with .cta }}
     <p class="section__cta"><a href="{{ .url }}" class="btn btn--primary">{{ .text }}</a></p>
     {{ end }}
   </div>
 </section>
-{{ end }}
 {{ end }}
 
 {{/* Prefab info */}}
