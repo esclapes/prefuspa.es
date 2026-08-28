@@ -9,30 +9,30 @@ servicio, geografía, encuadres descartados).
 
 ---
 
-## 1. Bloqueantes de verdad
+## 1. Bloqueante: falta el consentimiento de cookies
 
-### La analítica no recoge nada
+### GA4 ya está activo, y sin banner
 
-El contenedor **`GTM-NGBLTR85`** está publicado y carga en todas las páginas, pero está
-**vacío**: `"tags":[]`, `"predicates":[]`, `"rules":[]`. No hay etiqueta de GA4, así que
-**cero datos** desde que se instaló.
+El contenedor **`GTM-NGBLTR85`** tiene desde el 28/08 una etiqueta **Google Tag con
+`G-F2EJHC13TQ`** (versión 2 del contenedor, publicada), así que **GA4 está recogiendo
+datos en producción**. Comprobado leyendo el `gtm.js` que sirve Google.
 
-Para arreglarlo: crear la propiedad GA4, añadir la etiqueta **Google Tag** con el
-`G-XXXXXXXXXX` y disparador *Initialization – All Pages*, y **publicar** el contenedor.
-Un espacio de trabajo guardado sin publicar se ve exactamente así.
+Eso convierte el consentimiento en un pendiente **real, no futuro**: hay analítica
+dejando cookies en todas las páginas y **no existe ningún mecanismo de consentimiento
+previo**. Hay página de política de cookies (`/legal/politica-de-cookies/`) pero eso no
+sustituye al banner. En España lo exige la AEPD.
 
-No hace falta tocar el repo: la instalación está hecha
-(`layouts/partials/head.html:5-11` y `layouts/_default/baseof.html:7-11`, ambos con
-`hugo.IsProduction`).
+Dos vías:
+- Banner de consentimiento + **Consent Mode** de GTM, que es la opción correcta y la que
+  además permite seguir midiendo de forma agregada antes de aceptar.
+- O poner GA4 en modo sin cookies hasta que haya banner.
 
-### Sin banner de consentimiento
+La instalación de GTM en el repo está bien y no hay que tocarla
+(`layouts/partials/head.html:5-11` y `layouts/_default/baseof.html:7-11`, las dos con
+`hugo.IsProduction`, así que el desarrollo local no contamina los datos).
 
-Hoy es inocuo porque el contenedor está vacío y no se dejan cookies. **En el momento en
-que entre GA4 pasa a ser exigible** (AEPD/ePrivacy): consentimiento previo antes de
-cargar analítica. Hay página de política de cookies (`/legal/politica-de-cookies/`) pero
-ningún mecanismo de consentimiento.
-
-Opciones: banner + Consent Mode de GTM, o GA4 en modo sin cookies hasta que haya banner.
+**Comprobar de paso** que llegan datos a GA4 en Tiempo real: la etiqueta está en el
+contenedor, pero eso no garantiza que la propiedad esté bien configurada.
 
 ---
 

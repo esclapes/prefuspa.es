@@ -129,7 +129,6 @@ hugo --gc --minify   # Production build (used by Netlify)
 Lista completa, priorizada y con el porqué de cada punto: **`docs/BACKLOG.md`**.
 Incluye también las decisiones ya cerradas, para no volver sobre ellas.
 
-Los dos bloqueantes de verdad:
-- [ ] **El contenedor de GTM está vacío**: carga en todas las páginas pero no tiene
-      ninguna etiqueta, así que la analítica no recoge nada. Falta la etiqueta de GA4.
-- [ ] **Sin banner de consentimiento**, exigible en el momento en que entre GA4.
+El bloqueante de verdad:
+- [ ] **GA4 (`G-F2EJHC13TQ`) ya está activo vía GTM y no hay banner de consentimiento.**
+      Hay analítica dejando cookies en todas las páginas sin consentimiento previo.
