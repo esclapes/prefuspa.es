@@ -16,13 +16,13 @@ scope:
   intro: "Llevamos años haciendo lo mismo todos los días: la estructura de madera y los cerramientos, es decir, el esqueleto de la casa y los muros, la cubierta y el aislamiento que la separan del exterior. Lo hacemos con nuestra gente y en nuestro taller."
   modes:
     - label: "Tiny houses de madera"
-      image: "/images/home/render-house.webp"
-      alt: "Tiny house de madera iluminada al anochecer, con las puertas de cristal abiertas al jardín"
+      image: "/images/services/tiny-house-madera-paja.webp"
+      alt: "Tiny house acabada con paredes de cal, carpintería de madera y porche de cañizo, entre pinos"
       name: "Si es una tiny house, la llevamos entera"
       content: |
         Una tiny house, un estudio en el jardín, una construcción apoyada sobre pilares o pilotes metálicos que no necesita cimentación de hormigón. Cuando no hace falta arquitecto ni trabajos de albañilería, lo hacemos de principio a fin: lo diseñamos, lo fabricamos en taller y lo montamos en tu parcela. Un solo interlocutor de principio a fin.
     - label: "Viviendas ecológicas de madera"
-      image: "/images/services/timber-frame.webp"
+      image: "/images/services/estructura-madera-casa-prefabricada.webp"
       alt: "Estructura de madera de una vivienda montada sobre su cimentación, con la sierra al fondo"
       name: "Si es una vivienda, trabajamos con tu arquitecto"
       content: |

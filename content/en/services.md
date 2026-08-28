@@ -16,13 +16,13 @@ scope:
   intro: "We have spent years doing the same thing every day: the timber structure and the building envelope — the frame of the house, plus the walls, roof and insulation that separate it from the outside. Our own team, our own workshop."
   modes:
     - label: "Timber tiny houses"
-      image: "/images/home/render-house.webp"
-      alt: "Timber tiny house lit at dusk, glass doors opening onto the garden"
+      image: "/images/services/tiny-house-madera-paja.webp"
+      alt: "Finished tiny house with lime-rendered walls, timber trim and a reed-shaded porch, among pine trees"
       name: "If it is a tiny house, we handle all of it"
       content: |
         A tiny house, a garden studio, a build resting on posts or steel piles that needs no concrete foundation. When there is no architect and no bricklaying involved, we take it from start to finish: we design it, build it in our workshop and assemble it on your plot. One person to talk to, from start to finish.
     - label: "Timber eco homes"
-      image: "/images/services/timber-frame.webp"
+      image: "/images/services/estructura-madera-casa-prefabricada.webp"
       alt: "Timber frame of a house standing on its foundation, with the sierra behind"
       name: "If it is a house, we work with your architect"
       content: |

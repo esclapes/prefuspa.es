@@ -16,13 +16,13 @@ scope:
   intro: "Fa anys que fem el mateix cada dia: l'estructura de fusta i els tancaments, és a dir, l'esquelet de la casa i els murs, la coberta i l'aïllament que la separen de fora. Amb la nostra gent i al nostre taller."
   modes:
     - label: "Tiny houses de fusta"
-      image: "/images/home/render-house.webp"
-      alt: "Tiny house de fusta il·luminada al capvespre, amb les portes de vidre obertes al jardí"
+      image: "/images/services/tiny-house-madera-paja.webp"
+      alt: "Tiny house acabada amb parets de calç, fusteria de fusta i porxo de canyís, entre pins"
       name: "Si és una tiny house, la fem sencera"
       content: |
         Una tiny house, un estudi al jardí, una construcció damunt de pilars o pilots metàl·lics que no necessita fonamentació de formigó. Quan no fa falta arquitecte ni treballs de paleta, la fem de cap a cap: la dissenyem, la fabriquem al taller i la muntem a la teua parcel·la. Un sol interlocutor de cap a cap.
     - label: "Vivendes ecològiques de fusta"
-      image: "/images/services/timber-frame.webp"
+      image: "/images/services/estructura-madera-casa-prefabricada.webp"
       alt: "Estructura de fusta d'una vivenda muntada damunt de la fonamentació, amb la serra al fons"
       name: "Si és una vivenda, treballem amb el teu arquitecte"
       content: |
