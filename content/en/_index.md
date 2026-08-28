@@ -1,7 +1,7 @@
 ---
-title: "Sustainable Prefab Homes in Alicante, Spain"
+title: "Sustainable Prefab Homes between Alicante and Valencia"
 translationKey: "home"
-description: "Prefab eco homes in Alicante, Spain. Sustainable construction with wood and straw, built for the Mediterranean climate."
+description: "Prefab eco homes between Alicante and Valencia, on Spain's Mediterranean coast. Sustainable construction with wood and straw, built for the Mediterranean climate."
 hero_subtitle: "Sustainable prefab homes in Spain, designed for the way you want to live"
 hero_cta:
   text: "Let's talk about your project"
@@ -9,27 +9,25 @@ hero_cta:
 intro:
   title: "Beautiful homes that happen to be kind to the planet"
   content: |
-    We build homes with wood and straw -- materials that have worked for centuries, now combined with modern engineering to create houses that breathe, regulate their own temperature naturally and last for generations.
+    We build homes with wood and straw — materials that have worked for centuries, now combined with modern engineering to create houses that breathe, regulate their own temperature naturally and last for generations.
 
-    The result is a home with lower energy bills, healthier indoor air and a dramatically smaller environmental footprint. Construction takes weeks rather than months, and the finished house looks and feels like any high-quality build. The only difference is what it is made of -- and that difference matters.
+    The result is a home with lower energy bills, healthier indoor air and a dramatically smaller environmental footprint. Construction takes weeks rather than months, and the finished house looks and feels like any high-quality build. The only difference is what it is made of — and that difference matters.
 video:
   src: "/images/home/video-prefuspa.mp4"
 services:
   title: "What we build"
   items:
-    - name: "Eco homes"
-      image: "/images/services/eco-houses.webp"
-    - name: "Prefab buildings"
-      image: "/images/services/prefab.webp"
-    - name: "Tiny Houses"
+    - name: "Timber tiny houses"
       image: "/images/home/render-house.webp"
+    - name: "Timber eco homes"
+      image: "/images/services/eco-houses.webp"
   cta:
     text: "Tell us what you have in mind"
     url: "/en/contact/"
 sustainability:
   title: "Natural building for a healthier home"
   content: |
-    Our homes use wood frames, compressed straw insulation and lime renders -- all natural, breathable materials that regulate humidity and temperature without mechanical systems working overtime. The indoor air quality is noticeably better from the moment you step inside.
+    Our homes use wood frames, compressed straw insulation and lime renders — all natural, breathable materials that regulate humidity and temperature without mechanical systems working overtime. The indoor air quality is noticeably better from the moment you step inside.
 
     Straw is one of the best insulating materials available: renewable, locally sourced and capable of thermal performance two to three times better than conventional walls. Combined with responsibly sourced timber, it creates a building envelope that keeps you cool in summer, warm in winter and comfortable all year round.
 values:

@@ -26,3 +26,71 @@
     overflow: hidden;
   }
 }
+
+// Scope section: specialty + two ways of working
+.section--scope {
+  .section__intro {
+    max-width: 62ch;
+    margin-inline: auto;
+    text-align: center;
+    color: $color-gray;
+  }
+}
+
+.scope-grid {
+  display: grid;
+  gap: $spacing * 3;
+  grid-template-columns: 1fr;
+  margin-top: $spacing * 5;
+
+  @include tablet {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.scope-card {
+  background: $color-cream;
+  border-radius: $radius-lg;
+  padding: $spacing * 4 $spacing * 3;
+  border-top: 3px solid $color-green;
+
+  &:last-child {
+    border-top-color: $color-pink;
+  }
+
+  &__label {
+    display: inline-block;
+    font-size: $font-size-sm;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: $color-gray;
+    margin-bottom: $spacing;
+  }
+
+  h3 {
+    font-size: $font-size-h4;
+    margin-bottom: $spacing * 1.5;
+  }
+
+  &__body,
+  &__body p {
+    color: $color-gray;
+    line-height: 1.6;
+  }
+
+  &__body p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.scope-note {
+  max-width: 62ch;
+  margin: ($spacing * 4) auto 0;
+  padding: $spacing * 2.5 $spacing * 3;
+  background: $color-white;
+  border-left: 3px solid $color-pink;
+  border-radius: $radius;
+  text-align: left;
+  font-weight: 500;
+}

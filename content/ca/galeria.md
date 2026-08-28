@@ -1,7 +1,7 @@
 ---
 title: "Galeria de projectes"
 translationKey: "gallery"
-description: "Projectes de cases sostenibles de fusta i palla construïts per PREFUSPA a Alacant."
+description: "Projectes de cases sostenibles de fusta i palla construïts per PREFUSPA entre Alacant i València."
 layout: galeria
 type: page
 value_prop:

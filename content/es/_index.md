@@ -1,7 +1,7 @@
 ---
-title: "Casas prefabricadas de madera y paja en Alicante"
+title: "Casas prefabricadas de madera y paja entre Alicante y Valencia"
 translationKey: "home"
-description: "Construimos casas prefabricadas con madera y paja en Alicante. Hogares eficientes, saludables y listos en semanas."
+description: "Construimos casas prefabricadas con madera y paja entre Alicante y Valencia, desde nuestro taller en la Marina Alta. Hogares eficientes, saludables y listos en semanas."
 hero_subtitle: "Tu hogar, hecho de lo que la tierra nos da"
 hero_cta:
   text: "Hablemos de tu proyecto"
@@ -15,14 +15,12 @@ intro:
 video:
   src: "/images/home/video-prefuspa.mp4"
 services:
-  title: "Tres formas de llegar a tu hogar ideal"
+  title: "Dos formas de llegar a tu hogar ideal"
   items:
-    - name: "Casas ecológicas"
-      image: "/images/services/eco-houses.webp"
-    - name: "Prefabricados"
-      image: "/images/services/prefab.webp"
-    - name: "Tiny Houses"
+    - name: "Tiny houses de madera"
       image: "/images/home/render-house.webp"
+    - name: "Viviendas ecológicas de madera"
+      image: "/images/services/eco-houses.webp"
   cta:
     text: "Cuéntanos qué tienes en mente"
     url: "/contacto/"

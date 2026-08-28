@@ -1,7 +1,7 @@
 ---
-title: "PREFUSPA — Cases sostenibles de fusta i palla a Alacant"
+title: "Cases prefabricades de fusta i palla entre Alacant i València"
 translationKey: "home"
-description: "Cases prefabricades de fusta i palla a Alacant. Bioconstrucció sostenible des de la Vall de Laguar."
+description: "Cases prefabricades de fusta i palla entre Alacant i València. Bioconstrucció sostenible des de la Vall de Laguar."
 hero_subtitle: "Construïm la teua llar sostenible amb fusta i palla"
 hero_cta:
   text: "Parlem del teu projecte"
@@ -15,14 +15,12 @@ intro:
 video:
   src: "/images/home/video-prefuspa.mp4"
 services:
-  title: "Serveis sostenibles al teu abast"
+  title: "Dos formes d'arribar a la teua llar"
   items:
-    - name: "Cases ecològiques"
-      image: "/images/services/eco-houses.webp"
-    - name: "Prefabricats"
-      image: "/images/services/prefab.webp"
-    - name: "Tiny Houses"
+    - name: "Tiny houses de fusta"
       image: "/images/home/render-house.webp"
+    - name: "Vivendes ecològiques de fusta"
+      image: "/images/services/eco-houses.webp"
   cta:
     text: "Parlem? T'ajudem a trobar la millor solució per a tu"
     url: "/ca/contacte/"

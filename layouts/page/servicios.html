@@ -25,6 +25,33 @@
 </section>
 {{ end }}
 
+{{/* Scope: what we do and how we work with others */}}
+{{ with .Params.scope }}
+<section class="section section--highlight section--scope">
+  <div class="container">
+    <h2>{{ .title }}</h2>
+    {{ with .intro }}<p class="section__intro">{{ . }}</p>{{ end }}
+    {{ with .modes }}
+    <div class="scope-grid">
+      {{ range . }}
+      <article class="scope-card">
+        {{ with .label }}<span class="scope-card__label">{{ . }}</span>{{ end }}
+        <h3>{{ .name }}</h3>
+        <div class="scope-card__body">{{ .content | markdownify }}</div>
+      </article>
+      {{ end }}
+    </div>
+    {{ end }}
+    {{ with .note }}
+    <p class="scope-note">{{ . }}</p>
+    {{ end }}
+    {{ with .cta }}
+    <p class="section__cta"><a href="{{ .url }}" class="btn btn--primary">{{ .text }}</a></p>
+    {{ end }}
+  </div>
+</section>
+{{ end }}
+
 {{/* Services Grid */}}
 {{ with .Params.services }}
 <section class="section section--services">

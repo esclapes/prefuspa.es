@@ -1,5 +1,5 @@
 baseURL = 'https://prefuspa.com/'
-title = 'PREFUSPA — Prefabricats de fusta i palla'
+title = 'PREFUSPA'
 defaultContentLanguage = 'es'
 defaultContentLanguageInSubdir = false
 enableRobotsTXT = true
@@ -17,27 +17,27 @@ enableGitInfo = false
     languageCode = 'es'
     weight = 1
     contentDir = 'content/es'
-    title = 'PREFUSPA — Casas sostenibles y ecológicas'
+    title = 'PREFUSPA'
     [languages.es.params]
-      description = 'Casas prefabricadas sostenibles y ecológicas en Alicante. Bioconstrucción con madera y paja.'
+      description = 'Casas prefabricadas sostenibles y ecológicas entre Alicante y Valencia. Bioconstrucción con madera y paja.'
 
   [languages.en]
     languageName = 'English'
     languageCode = 'en'
     weight = 2
     contentDir = 'content/en'
-    title = 'PREFUSPA — Sustainable & Ecological Houses'
+    title = 'PREFUSPA'
     [languages.en.params]
-      description = 'Sustainable prefabricated ecological houses in Alicante, Spain. Bioconstruction with wood and straw.'
+      description = 'Sustainable prefabricated ecological houses between Alicante and Valencia, Spain. Bioconstruction with wood and straw.'
 
   [languages.ca]
     languageName = 'Valencià'
     languageCode = 'ca'
     weight = 3
     contentDir = 'content/ca'
-    title = 'PREFUSPA — Cases sostenibles i ecològiques'
+    title = 'PREFUSPA'
     [languages.ca.params]
-      description = 'Cases prefabricades sostenibles i ecològiques a Alacant. Bioconstrucció amb fusta i palla.'
+      description = 'Cases prefabricades sostenibles i ecològiques entre Alacant i València. Bioconstrucció amb fusta i palla.'
 
 [params]
   phone = '+34 653 772 074'
