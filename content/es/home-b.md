@@ -13,7 +13,7 @@ hero_cta:
 video:
   src: "/images/home/video-prefuspa.mp4"
 lead_intro: |
-  Hacemos casas con **madera y paja**: materiales que llevan siglos funcionando, combinados con ingeniería moderna para que respiren, **regulen su temperatura solas** y duren generaciones.<br>Las fabricamos en nuestro taller de La Vall de Laguar y las montamos **entre Alicante y Valencia**.<br>[Descubre cómo lo hacemos](/servicios/).
+  Hacemos casas con **madera y paja**: materiales que llevan siglos funcionando, combinados con ingeniería moderna para que respiren, **regulen su temperatura solas** y duren generaciones.<br>Las fabricamos en nuestro taller de La Vall de Laguar y las montamos **entre Alicante y Valencia**. [Descubre cómo lo hacemos](/servicios/).
 values:
   title: "Construimos diferente porque vivir bien importa"
   items:
