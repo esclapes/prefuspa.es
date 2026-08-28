@@ -195,12 +195,19 @@
       flex-direction: row;
       align-items: flex-end;
       justify-content: space-between;
-      gap: $spacing * 6;
+      gap: $spacing * 5;
     }
   }
 
+  // El titular se queda con todo el espacio que no pida el botón.
+  // Nada de max-width en ch aquí: ch resuelve contra el tamaño de fuente
+  // de este contenedor (16px), no contra el del h1, y sale tres veces
+  // más estrecho de lo que parece.
   &__heading {
-    @include desktop { max-width: 22ch; }
+    @include desktop {
+      flex: 1 1 auto;
+      min-width: 0;
+    }
   }
 
   h1 {
@@ -214,10 +221,11 @@
     margin: $spacing * 1.5 0 0;
     color: $color-white;
     font-size: $font-size-lg;
+    max-width: 34rem;
   }
 
   &__action {
-    flex-shrink: 0;
+    flex: 0 0 auto;
 
     @include desktop { text-align: right; }
   }
