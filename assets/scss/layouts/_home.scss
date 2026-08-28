@@ -139,11 +139,16 @@
 // layouts/page/home-b.html si se descarta la variante.
 // ─────────────────────────────────────────────────────────────────────
 
-// Hero de vídeo a sangre (rompe el container: ocupa todo el viewport de ancho)
+// El hero se limita al mismo ancho que el header ($container-max, 1200px)
+.hero-video-band {
+  padding-block: $spacing * 3 0;
+}
+
 .hero-video {
   position: relative;
   width: 100%;
-  height: clamp(420px, 68vh, 720px);
+  height: clamp(380px, 58vh, 620px);
+  border-radius: $radius-lg;
   overflow: hidden;
   background: $color-black;
   display: flex;
@@ -175,7 +180,9 @@
   &__content {
     position: relative;
     width: 100%;
-    padding-block: $spacing * 5;
+    padding: $spacing * 4 $spacing * 3;
+
+    @include tablet { padding: $spacing * 5; }
   }
 
   // Título a la izquierda, acción a la derecha
@@ -221,27 +228,44 @@
 
   .hero-video {
     background: $color-black url('/images/home/hero-photo.webp') center / cover no-repeat;
+    border-radius: $radius-lg;
   }
 }
 
-// Párrafo suelto: sin titular, tipografía grande, medida más ancha que el
-// cuerpo normal para que acompañe al hero de arriba.
+// ── Bloque de párrafo destacado ──────────────────────────────────────
+// Texto sin titular que sostiene la página por sí solo: cuerpo grande,
+// interlineado amplio y una medida más ancha que un bloque normal.
+// El ancho sube a la vez que la fuente, así la línea se mantiene en unos
+// 75 caracteres, que es el límite de lo cómodo de leer.
 .section--lead {
+  padding-block: $spacing * 8;
+
+  @include tablet {
+    padding-block: $spacing * 11;
+  }
+
   .lead {
-    max-width: 62rem;
+    max-width: 66rem;
 
     p {
       // Escalado por breakpoints, no clamp(): libsass no evalúa rem + vw
-      font-size: 1.25rem;
-      line-height: 1.5;
+      font-size: 1.35rem;
+      line-height: 1.7;
       color: $color-black;
-      margin-bottom: $spacing * 2;
+      margin-bottom: $spacing * 3;
       text-wrap: pretty;
 
-      @include tablet  { font-size: 1.4rem; }
-      @include desktop { font-size: 1.6rem; }
+      @include tablet  { font-size: 1.55rem; }
+      @include desktop { font-size: 1.75rem; }
     }
 
     p:last-child { margin-bottom: 0; }
+
+    // Las negritas son los puntos de entrada de un bloque sin titular.
+    // Dos o tres por párrafo: más, y deja de destacar nada.
+    strong {
+      font-weight: 700;
+      color: $color-black;
+    }
   }
 }

@@ -128,6 +128,23 @@ fondo, solo con el borde, y funciona sobre crema y sobre blanco.
 `markdownify` **no envuelve en `<p>`** un párrafo único, así que estiliza el contenedor
 (`&__body`) además del `p`, o el texto se queda sin color ni interlineado.
 
+### Bloque de párrafo destacado (`.section--lead` / `.lead`)
+
+Texto sin titular que sostiene un tramo de página por sí solo. Tres rasgos, y los tres
+importan a la vez:
+
+- **Cuerpo grande**: 1.35 → 1.55 → 1.75 rem por breakpoint.
+- **Interlineado amplio**: 1.7, frente al 1.6 del cuerpo normal. A ese tamaño hace falta
+  más aire o el bloque se apelmaza.
+- **Medida más ancha**: 66 rem, frente a los 700 px de un `section__intro`.
+
+El ancho sube **a la vez** que la fuente a propósito: así la línea se queda en unos
+75 caracteres en escritorio, que es el techo de lo cómodo de leer. Si ensanchas la caja
+sin subir el cuerpo, la línea se alarga y cuesta seguirla.
+
+**Usa negritas dentro.** Sin titular que oriente, las negritas son los únicos puntos de
+entrada del bloque. Dos o tres por párrafo: a partir de ahí dejan de destacar nada.
+
 ### Comparar dos estilos
 
 Cuando haya que elegir entre dos aspectos, usa **una estructura compartida con dos

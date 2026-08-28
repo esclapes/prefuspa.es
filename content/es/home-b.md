@@ -13,9 +13,9 @@ hero_cta:
 video:
   src: "/images/home/video-prefuspa.mp4"
 lead_intro: |
-  Hacemos casas con madera y paja: materiales que llevan siglos funcionando, combinados con ingeniería moderna para que respiren, regulen su temperatura solas y duren generaciones. Las fabricamos en nuestro taller de la Vall de Laguar y las montamos entre Alicante y Valencia. [Así trabajamos en cada proyecto](/servicios/).
+  Hacemos casas con **madera y paja**: materiales que llevan siglos funcionando, combinados con ingeniería moderna para que respiren, **regulen su temperatura solas** y duren generaciones. Las fabricamos en nuestro taller de la Vall de Laguar y las montamos **entre Alicante y Valencia**. [Así trabajamos en cada proyecto](/servicios/).
 values:
-  title: "Lo que nos mueve cada día"
+  title: "Construimos diferente porque vivir bien importa"
   items:
     - number: "1"
       name: "Salud en cada rincón"
@@ -30,7 +30,7 @@ values:
       name: "Eficiencia sin renuncias"
       description: "Facturas energéticas mínimas, confort térmico todo el año y un diseño que se adapta a tu forma de vivir. Sin compromisos."
 lead_bio: |
-  Lo que no se ve de una casa así es lo que más se nota. El aire es más limpio porque ningún material suelta tóxicos, las paredes regulan la humedad sin una sola máquina y la temperatura se sostiene casi sin gastar energía. Quien ha vivido en una casa de madera y paja no vuelve al hormigón.
+  Lo que no se ve de una casa así es **lo que más se nota**. El aire es más limpio porque ningún material suelta tóxicos, las paredes regulan la humedad **sin una sola máquina** y la temperatura se sostiene casi sin gastar energía. Quien ha vivido en una casa de madera y paja **no vuelve al hormigón**.
 testimonials:
   title: "Lo que dicen quienes ya viven en sus casas"
 final_cta:
