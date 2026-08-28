@@ -18,11 +18,11 @@ scope:
     - label: "Timber tiny houses"
       name: "If it is a tiny house, we handle all of it"
       content: |
-        A tiny house, a garden studio, a build resting on posts or steel piles that needs no concrete foundation. When there is no architect and no bricklaying involved, we take it from start to finish: we design it, build it in our workshop and assemble it on your plot. One person to talk to, one quote, one assembly date.
+        A tiny house, a garden studio, a build resting on posts or steel piles that needs no concrete foundation. When there is no architect and no bricklaying involved, we take it from start to finish: we design it, build it in our workshop and assemble it on your plot. One person to talk to, from start to finish.
     - label: "Timber eco homes"
       name: "If it is a house, we work with your architect"
       content: |
-        A home with an architect and a building permit takes several trades: whoever signs off the structural calculations, whoever pours the foundations, whoever renders the walls and lays the floors. We take care of the timber structure and the envelope, and we fit in with the rest of the team so you never have to play middleman. Your architect designs freely, and you avoid the supplier who has never worked in timber.
+        A home with an architect and a building permit takes several trades: whoever signs off the structural calculations, whoever pours the foundations, whoever renders the walls and lays the floors. We take care of the timber structure and the envelope, and we fit in with the rest of the team so you never have to play middleman. We prefabricate the whole timber structure and assemble it on site, with clear dates and costs from the start.
   note: "Planning a full house and you have no architect or builder yet? Write to us and we will introduce you to people we work with regularly around here. Starting with us is a perfectly normal way to start."
   cta:
     text: "Tell us what you have in mind"

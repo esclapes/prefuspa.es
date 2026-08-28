@@ -18,11 +18,11 @@ scope:
     - label: "Tiny houses de madera"
       name: "Si es una tiny house, la llevamos entera"
       content: |
-        Una tiny house, un estudio en el jardín, una construcción apoyada sobre pilares o pilotes metálicos que no necesita cimentación de hormigón. Cuando no hace falta arquitecto ni trabajos de albañilería, lo hacemos de principio a fin: lo diseñamos, lo fabricamos en taller y lo montamos en tu parcela. Un solo interlocutor, un presupuesto y una fecha de montaje.
+        Una tiny house, un estudio en el jardín, una construcción apoyada sobre pilares o pilotes metálicos que no necesita cimentación de hormigón. Cuando no hace falta arquitecto ni trabajos de albañilería, lo hacemos de principio a fin: lo diseñamos, lo fabricamos en taller y lo montamos en tu parcela. Un solo interlocutor de principio a fin.
     - label: "Viviendas ecológicas de madera"
       name: "Si es una vivienda, trabajamos con tu arquitecto"
       content: |
-        Una casa con arquitecto y licencia de obra la levantan varios oficios: quien firma el cálculo de estructura, quien hace la cimentación, quien enluce las paredes y pone los suelos. Nosotros nos ocupamos de la estructura de madera y de los cerramientos, y encajamos con el resto del equipo sin que tengas que hacer de intermediario. Tu arquitecto diseña con libertad y tú te ahorras al proveedor que nunca ha trabajado en madera.
+        Una casa con arquitecto y licencia de obra la levantan varios oficios: quien firma el cálculo de estructura, quien hace la cimentación, quien enluce las paredes y pone los suelos. Nosotros nos ocupamos de la estructura de madera y de los cerramientos, y encajamos con el resto del equipo sin que tengas que hacer de intermediario. Nosotros prefabricamos toda la estructura de madera y la montamos, con fechas y presupuestos claros desde el principio.
   note: "¿Es una vivienda y todavía no tienes arquitecto ni constructora? Escríbenos y te presentamos a gente con la que trabajamos habitualmente por aquí. Empezar por nosotros es una forma perfectamente normal de empezar."
   cta:
     text: "Cuéntanos qué tienes en mente"

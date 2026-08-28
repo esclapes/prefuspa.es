@@ -18,11 +18,11 @@ scope:
     - label: "Tiny houses de fusta"
       name: "Si és una tiny house, la fem sencera"
       content: |
-        Una tiny house, un estudi al jardí, una construcció damunt de pilars o pilots metàl·lics que no necessita fonamentació de formigó. Quan no fa falta arquitecte ni treballs de paleta, la fem de cap a cap: la dissenyem, la fabriquem al taller i la muntem a la teua parcel·la. Un sol interlocutor, un pressupost i una data de muntatge.
+        Una tiny house, un estudi al jardí, una construcció damunt de pilars o pilots metàl·lics que no necessita fonamentació de formigó. Quan no fa falta arquitecte ni treballs de paleta, la fem de cap a cap: la dissenyem, la fabriquem al taller i la muntem a la teua parcel·la. Un sol interlocutor de cap a cap.
     - label: "Vivendes ecològiques de fusta"
       name: "Si és una vivenda, treballem amb el teu arquitecte"
       content: |
-        Una casa amb arquitecte i llicència d'obra la fan diversos oficis: qui signa el càlcul d'estructura, qui fa la fonamentació, qui enlluïx les parets i posa els sòls. Nosaltres ens ocupem de l'estructura de fusta i dels tancaments, i encaixem amb la resta de l'equip sense que hages de fer d'intermediari. El teu arquitecte dissenya amb llibertat i tu t'estalvies el proveïdor que no ha treballat mai en fusta.
+        Una casa amb arquitecte i llicència d'obra la fan diversos oficis: qui signa el càlcul d'estructura, qui fa la fonamentació, qui enlluïx les parets i posa els sòls. Nosaltres ens ocupem de l'estructura de fusta i dels tancaments, i encaixem amb la resta de l'equip sense que hages de fer d'intermediari. Nosaltres prefabriquem tota l'estructura de fusta i la muntem, amb dates i pressupostos clars des del principi.
   note: "És una vivenda i encara no tens arquitecte ni constructora? Escriu-nos i et presentem gent amb qui treballem habitualment per ací. Començar per nosaltres és una manera perfectament normal de començar."
   cta:
     text: "Conta'ns què tens al cap"

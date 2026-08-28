@@ -52,11 +52,8 @@
   background: $color-cream;
   border-radius: $radius-lg;
   padding: $spacing * 4 $spacing * 3;
-  border-top: 3px solid $color-green;
-
-  &:last-child {
-    border-top-color: $color-pink;
-  }
+  box-shadow: $shadow;
+  border-top: 4px solid $color-pink;
 
   &__label {
     display: inline-block;

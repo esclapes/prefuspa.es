@@ -70,7 +70,7 @@ Corporate website for PREFUSPA (Prefabricats de fusta i palla) — sustainable p
 ```scss
 $color-cream: #FFF9EB;      // Background
 $color-green: #B6E6C7;      // Accent (eco/sustainability)
-$color-pink: #B66A6A;       // Accent (warmth/CTA)
+$color-pink: #9A5555;       // Accent (warmth/CTA) — AA as text (5.52:1 on white)
 $color-black: #1a1a1a;      // Text
 $color-white: #FFFFFF;       // Cards/contrast
 $color-whatsapp: #25D366;   // WhatsApp green
