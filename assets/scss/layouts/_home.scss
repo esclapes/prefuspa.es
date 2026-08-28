@@ -141,7 +141,12 @@
 
 // El hero se limita al mismo ancho que el header ($container-max, 1200px)
 .hero-video-band {
-  padding-block: $spacing * 3 0;
+  // Aire por abajo en crema, antes de que arranque la sección blanca
+  padding-block: $spacing * 3 $spacing * 5;
+
+  @include tablet {
+    padding-block: $spacing * 4 $spacing * 7;
+  }
 }
 
 .hero-video {
