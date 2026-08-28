@@ -1,16 +1,16 @@
 ---
-title: "Eco homes and prefab construction between Alicante and Valencia"
+title: "How we build your timber home"
 translationKey: "services"
 description: "Custom eco homes, modular prefab buildings and tiny houses between Alicante and Valencia, Spain. Sustainable construction with wood and straw."
 layout: servicios
 type: page
 hero_text: "From a family home to a tiny house for your plot: we design, manufacture and install wood-and-straw homes tailored to your life."
 about:
-  title: "Sustainable homes built for real life"
+  title: "Timber homes, built here"
   content: |
-    Not all prefab homes are the same. Ours are designed with natural materials — structural timber and straw insulation — that deliver thermal and acoustic performance difficult to match with conventional systems. The result is a comfortable, efficient and durable home.
+    We design, build and assemble houses with a timber structure and straw insulation from our own workshop in the Vall de Laguar, in the hills behind Dénia. We take on projects between Alicante and Valencia — roughly an hour's drive in either direction.
 
-    We work each project from scratch. We study the plot, the local climate and the way you live to propose a house that genuinely works — not a standard catalogue with your name on it. And we do it with build times that traditional construction simply cannot offer.
+    No two projects are alike, and no two plots are either. Before we propose anything we look at the land, the orientation and the way you live. What changes from one commission to the next is how much of the build we take on, and you will know that from day one.
 scope:
   title: "Timber is what we do"
   intro: "We have spent years doing the same thing every day: the timber structure and the building envelope — the frame of the house, plus the walls, roof and insulation that separate it from the outside. Our own team, our own workshop."

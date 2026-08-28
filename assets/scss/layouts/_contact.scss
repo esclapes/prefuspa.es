@@ -106,10 +106,8 @@
   }
 }
 
-// Location section
-.section--location {
-  background-color: $color-white;
-}
+// .section--location va en crema (fondo del body), para alternar con
+// contact-methods, que es blanca. No lleva regla propia.
 
 .contact-location {
   display: grid;

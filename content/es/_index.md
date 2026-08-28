@@ -1,5 +1,5 @@
 ---
-title: "Casas prefabricadas de madera y paja entre Alicante y Valencia"
+title: "Casas de madera y paja entre Alicante y Valencia"
 translationKey: "home"
 description: "Construimos casas prefabricadas con madera y paja entre Alicante y Valencia, desde nuestro taller en la Marina Alta. Hogares eficientes, saludables y listos en semanas."
 hero_subtitle: "Tu hogar, hecho de lo que la tierra nos da"
@@ -11,7 +11,7 @@ intro:
   content: |
     Hacemos casas con madera y paja. Así de simple y así de revolucionario. Son materiales que llevan siglos demostrando que funcionan, pero ahora los combinamos con ingeniería moderna para crear viviendas que respiran, regulan su temperatura de forma natural y duran generaciones.
 
-    El resultado es una casa que se construye en semanas, no en meses. Que en verano se mantiene fresca sin apenas aire acondicionado. Que en invierno conserva el calor sin disparar la factura. Y que, de paso, deja una huella mínima en el entorno. Porque cuidar el planeta y vivir mejor no deberían ser cosas separadas.
+    Trabajamos desde nuestro taller en la Vall de Laguar y montamos entre Alicante y Valencia. Si quieres ver cómo se hace —qué ponemos nosotros, qué pone tu arquitecto y en qué plazos—, [te lo contamos en detalle](/servicios/).
 video:
   src: "/images/home/video-prefuspa.mp4"
 services:

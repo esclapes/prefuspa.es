@@ -1,16 +1,16 @@
 ---
-title: "Cómo construimos tu casa"
+title: "Cómo construimos tu casa de madera"
 translationKey: "services"
 description: "Casas de madera y paja a medida, prefabricados modulares y tiny houses entre Alicante y Valencia. Descubre cómo trabajamos."
 layout: servicios
 type: page
 hero_text: "Desde una casa familiar hasta una tiny house para tu parcela: diseñamos, fabricamos e instalamos viviendas de madera y paja adaptadas a tu vida."
 about:
-  title: "Construir bien empieza por elegir bien"
+  title: "Casas de madera, hechas aquí"
   content: |
-    No todas las casas prefabricadas son iguales. Las nuestras se diseñan con materiales naturales —madera estructural y aislamiento de paja— que ofrecen un rendimiento térmico y acústico difícil de igualar con sistemas convencionales. El resultado es una vivienda confortable, eficiente y duradera.
+    Diseñamos, fabricamos y montamos casas con estructura de madera y aislamiento de paja desde nuestro taller de la Vall de Laguar, en el interior de la Marina Alta. Trabajamos entre Alicante y Valencia: más o menos una hora de camino en cada dirección.
 
-    Trabajamos cada proyecto desde cero. Estudiamos el terreno, el clima de la zona y tu forma de vivir para proponerte una casa que funcione de verdad, no un catálogo estándar con tu nombre encima. Y lo hacemos con plazos de obra que la construcción tradicional no puede ofrecer.
+    No hay dos proyectos iguales, ni dos parcelas iguales. Antes de proponerte nada miramos el terreno, la orientación y cómo vives. Lo que cambia de un encargo a otro es hasta dónde llegamos nosotros, y eso lo tienes claro desde el primer día.
 scope:
   title: "Lo nuestro es la madera"
   intro: "Llevamos años haciendo lo mismo todos los días: la estructura de madera y los cerramientos, es decir, el esqueleto de la casa y los muros, la cubierta y el aislamiento que la separan del exterior. Lo hacemos con nuestra gente y en nuestro taller."

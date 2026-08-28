@@ -1,16 +1,16 @@
 ---
-title: "Serveis de construcció sostenible entre Alacant i València"
+title: "Com construïm la teua casa de fusta"
 translationKey: "services"
 description: "Cases ecològiques, prefabricats de fusta i palla, i tiny houses. Construcció sostenible entre Alacant i València, des de la Vall de Laguar."
 layout: servicios
 type: page
 hero_text: "Cases prefabricades de fusta i palla, dissenyades per a viure bé i respectar l'entorn. Des de bungalous acollidors fins a residències familiars."
 about:
-  title: "La teua llar, feta amb respecte"
+  title: "Cases de fusta, fetes ací"
   content: |
-    L'arquitectura sostenible no va només d'estalviar energia: va de crear llocs on es viu millor. En PREFUSPA dissenyem i construïm cases que cuiden la teua salut, el teu confort i el medi ambient.
+    Dissenyem, fabriquem i muntem cases amb estructura de fusta i aïllament de palla des del nostre taller de la Vall de Laguar, a l'interior de la Marina Alta. Treballem entre Alacant i València: més o menys una hora de camí en cada direcció.
 
-    Treballem amb fusta i palla d'alta qualitat, integrem tecnologies eficients i pensem cada detall per a reduir el consum d'energia i aigua. El resultat: una casa que funciona millor, dura més i deixa menys petjada. Parlem del teu projecte?
+    No hi ha dos projectes iguals, ni dues parcel·les iguals. Abans de proposar-te res mirem el terreny, l'orientació i com vius. El que canvia d'un encàrrec a un altre és fins on arribem nosaltres, i això ho tens clar des del primer dia.
 scope:
   title: "La fusta és el que fem"
   intro: "Fa anys que fem el mateix cada dia: l'estructura de fusta i els tancaments, és a dir, l'esquelet de la casa i els murs, la coberta i l'aïllament que la separen de fora. Amb la nostra gent i al nostre taller."
@@ -51,12 +51,12 @@ systems:
         És un subproducte agrícola d'ací al costat i aïlla dos o tres vegades més que un mur convencional. En la pràctica: la casa es manté sola quasi tot l'any.
 prefab:
   subtitle: "El teu projecte comença ací"
-  title: "Cases prefabricades: la solució intel·ligent"
+  title: "Prefabricat no vol dir estàndard"
   content: |
-    Les cases prefabricades de fusta i palla són una alternativa moderna, eficient i sostenible a la construcció convencional. Es fabriquen en taller amb control de qualitat i es munten en l'emplaçament definitiu, cosa que reduïx el temps d'obra i els residus.
+    Les nostres vivendes es fabriquen al taller, peça a peça, amb un control de qualitat que l'obra tradicional no permet. Cada panell, cada unió, cada aïllament es revisa abans d'eixir de fàbrica. Després es transporta a la teua parcel·la i es munta en qüestió de setmanes.
 
-    Una casa prefabricada es pot tindre llesta en poques setmanes i pot estalviar-te fins a un 20% respecte a la construcció tradicional. A més, són més eficients energèticament — menys factures — i oferixen una qualitat d'aire interior molt superior. I tot això sense renunciar al disseny ni a la personalització.
+    Este procés té avantatges reals: terminis més curts, costos més previsibles, menys residus i una precisió constructiva superior. Però el més important és que el resultat final no pareix «prefabricat». Pareix, senzillament, una bona casa.
   cta:
-    text: "Vols saber-ne més? Parlem!"
+    text: "Parlem del teu projecte"
     url: "/ca/contacte/"
 ---

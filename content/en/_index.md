@@ -1,5 +1,5 @@
 ---
-title: "Sustainable Prefab Homes between Alicante and Valencia"
+title: "Timber and straw homes, Alicante to Valencia"
 translationKey: "home"
 description: "Prefab eco homes between Alicante and Valencia, on Spain's Mediterranean coast. Sustainable construction with wood and straw, built for the Mediterranean climate."
 hero_subtitle: "Sustainable prefab homes in Spain, designed for the way you want to live"
@@ -11,7 +11,7 @@ intro:
   content: |
     We build homes with wood and straw — materials that have worked for centuries, now combined with modern engineering to create houses that breathe, regulate their own temperature naturally and last for generations.
 
-    The result is a home with lower energy bills, healthier indoor air and a dramatically smaller environmental footprint. Construction takes weeks rather than months, and the finished house looks and feels like any high-quality build. The only difference is what it is made of — and that difference matters.
+    We work out of our own workshop in the Vall de Laguar, in the hills behind Dénia, and we build between Alicante and Valencia. If you want to see how it actually works — what we do, what your architect does and how long it takes — [we explain it here](/en/services/).
 video:
   src: "/images/home/video-prefuspa.mp4"
 services:

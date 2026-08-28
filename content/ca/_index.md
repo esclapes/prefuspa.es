@@ -1,17 +1,17 @@
 ---
-title: "Cases prefabricades de fusta i palla entre Alacant i València"
+title: "Cases de fusta i palla entre Alacant i València"
 translationKey: "home"
 description: "Cases prefabricades de fusta i palla entre Alacant i València. Bioconstrucció sostenible des de la Vall de Laguar."
-hero_subtitle: "Construïm la teua llar sostenible amb fusta i palla"
+hero_subtitle: "La teua llar, feta d'allò que la terra ens dona"
 hero_cta:
   text: "Parlem del teu projecte"
   url: "/ca/contacte/"
 intro:
-  title: "La teua llar sostenible, feta amb materials naturals"
+  title: "Construïm diferent perquè viure bé importa"
   content: |
-    En PREFUSPA construïm cases amb fusta i palla: materials naturals, sans i amb una petjada ambiental mínima. Des de la Vall de Laguar, dissenyem i fabriquem llars que són boniques, funcionals i respectuoses amb l'entorn.
+    Fem cases amb fusta i palla. Així de senzill i així de revolucionari. Són materials que fa segles que demostren que funcionen, però ara els combinem amb enginyeria moderna per a fer vivendes que respiren, regulen la temperatura de manera natural i duren generacions.
 
-    La construcció convencional és una de les activitats que més contamina. Triar una casa de PREFUSPA és invertir en la teua salut, en el teu confort i en el futur del planeta. I a més, t'estalvies temps i diners.
+    Treballem des del nostre taller de la Vall de Laguar i muntem entre Alacant i València. Si vols veure com es fa —què posem nosaltres, què posa el teu arquitecte i en quins terminis—, [t'ho contem amb detall](/ca/serveis/).
 video:
   src: "/images/home/video-prefuspa.mp4"
 services:
@@ -30,34 +30,34 @@ services:
     text: "Com treballem en cada cas"
     url: "/ca/serveis/"
 sustainability:
-  title: "Bioconstrucció: una llar sana per a viure millor"
+  title: "Bioconstrucció: quan la casa cuida de tu"
   content: |
-    La teua casa hauria de ser el lloc on millor et trobes. Per això treballem amb bioconstrucció: un sistema que fa servir materials naturals per a crear espais sans, confortables i eficients.
+    Una casa de bioconstrucció no és només una vivenda amb materials naturals. És un espai on l'aire que respires és més net, on les parets regulen la humitat sense màquines i on la temperatura es manté estable quasi sense consum energètic.
 
-    Una casa feta amb fusta i palla respira millor, manté la temperatura de forma natural i oferix una qualitat d'aire interior molt superior. A més, la bioconstrucció reduïx l'impacte ambiental des del primer dia. Cuidar de tu i del planeta pot anar de la mà.
+    La fusta i la palla són aïllants extraordinaris, transpirables i renovables. No emeten compostos tòxics. No generen residus que tarden segles a desaparéixer. I creen un ambient interior que es nota des del primer moment en què creues la porta. Qui ha viscut en una casa així no torna al formigó.
 values:
   title: "Per què construir amb PREFUSPA"
   items:
     - number: "1"
-      name: "Llars sanes i naturals"
-      description: "Materials naturals que cuiden la qualitat de l'aire i creen un ambient saludable per a tota la família."
+      name: "Salut en cada racó"
+      description: "Materials naturals que no emeten tòxics. Aire interior net sense purificadors. Una llar que cuida el teu benestar sense que hages de pensar-hi."
     - number: "2"
-      name: "Compromís amb el planeta"
-      description: "Cada casa que construïm té una petjada ambiental mínima. Fusta i palla, no formigó."
+      name: "Respecte per l'entorn"
+      description: "Fusta de boscos gestionats, palla de cultius locals, residus mínims en obra. Construir sense deixar rastre negatiu és possible."
     - number: "3"
-      name: "Rapidesa i eficiència"
-      description: "La fabricació en taller reduïx els terminis i evita imprevistos. La teua casa, en menys temps del que penses."
+      name: "La teua casa, en setmanes"
+      description: "La fabricació en taller reduïx els terminis dràsticament. Menys temps d'obra, menys molèsties i el mateix nivell d'acabat que esperaries d'una construcció a mida."
     - number: "4"
-      name: "Innovació al servei de la natura"
-      description: "Tecnologia i disseny per a crear cases que funcionen millor gastant menys energia."
+      name: "Eficiència sense renúncies"
+      description: "Factures energètiques mínimes, confort tèrmic tot l'any i un disseny que s'adapta a la teua manera de viure. Sense compromisos."
 testimonials:
-  title: "Què diuen els nostres clients"
+  title: "El que diuen els qui ja viuen a les seues cases"
 final_cta:
-  title: "El futur de la construcció ja és ací"
+  title: "La teua pròxima llar pot ser diferent"
   content: |
-    Cada casa que construïm amb fusta i palla és un pas cap a un futur on les persones i la natura van de la mà. No és només una casa: és la teua manera de viure.
+    Cada casa que construïm naix d'una conversa. D'entendre com vius, què necessites i què somies. Després li donem forma amb els millors materials que la natura oferix i la precisió que la tecnologia permet.
 
-    Comença el teu camí cap a una llar sostenible amb PREFUSPA.
+    Si fa temps que li dones voltes a la idea de construir, este és un bon moment per a començar a concretar-la.
   text: "Descobrix els nostres serveis"
   url: "/ca/serveis/"
 ---
