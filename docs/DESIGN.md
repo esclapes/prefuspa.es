@@ -125,8 +125,12 @@ fondo, solo con el borde, y funciona sobre crema y sobre blanco.
     .cat-card__body        $color-gray, line-height 1.6
 ```
 
-`markdownify` **no envuelve en `<p>`** un párrafo único, así que estiliza el contenedor
-(`&__body`) además del `p`, o el texto se queda sin color ni interlineado.
+> **Trampa de `markdownify`.** Con un párrafo único **no envuelve en `<p>`**: el texto sale
+> como nodo suelto dentro del contenedor. Cualquier regla escrita contra `p` no encuentra
+> nada y el texto se queda con la tipografía heredada del `body`, que suele ser la mitad de
+> la que pretendías. **Pon la tipografía en el contenedor**, y reserva las reglas de `p`
+> para los márgenes entre párrafos. Si al inspeccionar ves texto suelto sin `<p>` alrededor,
+> es esto. Afecta a `.cat-card__body`, `.service-card__body` y `.lead`.
 
 ### Bloque de párrafo destacado (`.section--lead` / `.lead`)
 
