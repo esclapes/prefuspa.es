@@ -133,3 +133,84 @@
 
 // .section--testimonials va en crema (fondo del body), para alternar con
 // values, que es blanca. No lleva regla propia.
+
+// ─────────────────────────────────────────────────────────────────────
+// PROTOTIPO home-b: el vídeo como hero above the fold.
+// Borrar junto con content/es/home-b.md y layouts/page/home-b.html si
+// se descarta la variante.
+// ─────────────────────────────────────────────────────────────────────
+.hero--video {
+  padding-block: $spacing * 3 $spacing * 6;
+}
+
+.hero-video {
+  position: relative;
+  border-radius: $radius-lg;
+  overflow: hidden;
+  background: $color-black;
+
+  // El recorte panorámico: el vídeo es 3:2 y aquí se sirve mucho más ancho,
+  // así que cover recorta arriba y abajo en vez de deformar.
+  aspect-ratio: 16 / 10;
+
+  @include tablet  { aspect-ratio: 2 / 1; }
+  @include desktop { aspect-ratio: 21 / 9; }
+
+  &__media {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  // Velo para que el texto tenga contraste garantizado sobre cualquier
+  // fotograma. Opaco abajo (donde va el texto) y transparente arriba.
+  &__scrim {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      to top,
+      rgba(0, 0, 0, 0.78) 0%,
+      rgba(0, 0, 0, 0.62) 32%,
+      rgba(0, 0, 0, 0.15) 62%,
+      rgba(0, 0, 0, 0) 100%
+    );
+  }
+
+  &__content {
+    position: absolute;
+    inset: auto 0 0 0;
+    padding: $spacing * 3;
+    color: $color-white;
+
+    @include tablet  { padding: $spacing * 5; }
+    @include desktop { padding: $spacing * 6; max-width: 46rem; }
+
+    h1 {
+      color: $color-white;
+      margin-bottom: $spacing * 1.5;
+      text-wrap: balance;
+    }
+  }
+
+  &__subtitle {
+    color: $color-white;
+    font-size: $font-size-lg;
+    margin-bottom: $spacing * 3;
+    max-width: 34rem;
+  }
+}
+
+// Sin autoplay para quien pide menos movimiento: se congela en el póster
+// y se devuelven los controles.
+@media (prefers-reduced-motion: reduce) {
+  .hero-video__media {
+    display: none;
+  }
+
+  .hero-video {
+    background: $color-black url('/images/home/hero-photo.webp') center / cover no-repeat;
+  }
+}

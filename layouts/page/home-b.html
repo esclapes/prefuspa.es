@@ -1,0 +1,127 @@
+{{ define "main" }}
+
+{{/* HERO DE VÍDEO — variante B: el vídeo es la entrada above the fold.
+     autoplay exige muted; playsinline evita que iOS abra el reproductor a pantalla
+     completa. El recorte panorámico lo hace aspect-ratio + object-fit: cover, no un
+     reencode del archivo. Con prefers-reduced-motion no se reproduce solo: se deja
+     el póster y los controles. */}}
+<section class="hero hero--video">
+  <div class="container">
+    <div class="hero-video">
+      <video
+        class="hero-video__media"
+        autoplay muted loop playsinline
+        preload="metadata"
+        poster="/images/home/hero-photo.webp"
+        aria-label="{{ .Title }}">
+        <source src="{{ .Params.video.src }}" type="video/mp4">
+      </video>
+      <div class="hero-video__scrim"></div>
+      <div class="hero-video__content">
+        <h1>{{ .Title }}</h1>
+        {{ with .Params.hero_subtitle }}<p class="hero-video__subtitle">{{ . }}</p>{{ end }}
+        {{ with .Params.hero_cta }}
+        <a href="{{ .url }}" class="btn btn--primary">{{ .text }}</a>
+        {{ end }}
+      </div>
+    </div>
+  </div>
+</section>
+
+{{/* Intro / About Section */}}
+{{ with .Params.intro }}
+<section class="section section--intro">
+  <div class="container">
+    <h2>{{ .title }}</h2>
+    <div class="intro__text">
+      {{ .content | markdownify }}
+    </div>
+  </div>
+</section>
+{{ end }}
+
+{{/* Services Preview */}}
+{{ with .Params.services }}
+<section class="section section--services">
+  <div class="container">
+    <h2>{{ .title }}</h2>
+    {{ with .intro }}<p class="section__intro">{{ . }}</p>{{ end }}
+    <div class="services-grid">
+      {{ range .items }}
+      <div class="service-card">
+        {{ if .image }}
+        <img src="{{ .image }}" alt="{{ .alt }}" loading="lazy">
+        {{ else }}
+        <div class="placeholder-image" style="aspect-ratio: 4/3;"></div>
+        {{ end }}
+        <h3>{{ .name }}</h3>
+        {{ with .teaser }}<p class="service-card__teaser">{{ . }}</p>{{ end }}
+      </div>
+      {{ end }}
+    </div>
+    {{ with .cta }}
+    <p class="section__cta">
+      <a href="{{ .url }}" class="btn btn--outline">{{ .text }}</a>
+    </p>
+    {{ end }}
+  </div>
+</section>
+{{ end }}
+
+{{/* Bio / Sustainability Section */}}
+{{ with .Params.sustainability }}
+<section class="section section--sustainability">
+  <div class="container">
+    <div class="highlight-box">
+      <h2>{{ .title }}</h2>
+      {{ .content | markdownify }}
+    </div>
+  </div>
+</section>
+{{ end }}
+
+{{/* Values / Features */}}
+{{ with .Params.values }}
+<section class="section section--values">
+  <div class="container">
+    <h2>{{ .title }}</h2>
+    <div class="values-grid">
+      {{ range .items }}
+      <div class="value-card">
+        <span class="value-card__number">{{ .number }}</span>
+        <h3>{{ .name }}</h3>
+        <p>{{ .description }}</p>
+      </div>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}
+
+{{/* Testimonials */}}
+{{ with .Params.testimonials }}
+<section class="section section--testimonials">
+  <div class="container">
+    <h2>{{ .title | default (i18n "testimonials_title") }}</h2>
+    {{ partial "google-reviews.html" $ }}
+  </div>
+</section>
+{{ end }}
+
+{{/* Final CTA */}}
+{{ with .Params.final_cta }}
+<section class="section section--cta">
+  <div class="container">
+    <div class="cta-block">
+      <h2>{{ .title }}</h2>
+      {{ .content | markdownify }}
+      <a href="{{ .url }}" class="btn btn--primary">{{ .text }}</a>
+    </div>
+    <div class="cta-block__image">
+      <img src="/images/home/finished-house.webp" alt="{{ .title }}" loading="lazy">
+    </div>
+  </div>
+</section>
+{{ end }}
+
+{{ end }}
