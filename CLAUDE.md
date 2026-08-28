@@ -66,6 +66,10 @@ Corporate website for PREFUSPA (Prefabricats de fusta i palla) — sustainable p
 - Gallery lightbox uses native `<dialog>` element (keyboard + touch support)
 - No redundant ARIA roles on semantic elements
 
+## Guías detalladas
+- `docs/DESIGN.md` — UI: paleta y sus ratios, reglas de contraste, ritmo de fondos, tarjetas, checklist de verificación
+- `docs/CONTENT.md` — contenido: alcance del servicio, geografía, encuadres descartados y por qué, jerga, reglas trilingües
+
 ## Design Tokens
 ```scss
 $color-cream: #FFF9EB;      // Background
