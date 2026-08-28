@@ -18,11 +18,13 @@
       <div class="hero-video__scrim"></div>
       <div class="hero-video__content">
         <div class="hero-video__inner">
-          <h1>{{ .Title }}</h1>
+          <div class="hero-video__heading">
+            <h1>{{ .Title }}</h1>
+            {{ with .Params.hero_subtitle }}<p class="hero-video__subtitle">{{ . }}</p>{{ end }}
+          </div>
           {{ with .Params.hero_cta }}
           <div class="hero-video__action">
             <a href="{{ .url }}" class="btn btn--primary">{{ .text }}</a>
-            {{ with .caption }}<p class="hero-video__caption">{{ . }}</p>{{ end }}
           </div>
           {{ end }}
         </div>
@@ -33,7 +35,7 @@
 
 {{/* Párrafo de entrada: sin título, tipografía grande, medida ancha */}}
 {{ with .Params.lead_intro }}
-<section class="section section--lead">
+<section class="section section--lead section--highlight">
   <div class="container lead">
     {{ . | markdownify }}
   </div>
@@ -42,10 +44,10 @@
 
 {{/* Lo que nos mueve cada día */}}
 {{ with .Params.values }}
-<section class="section section--values">
+<section class="section section--values section--on-cream">
   <div class="container">
     <h2>{{ .title }}</h2>
-    <div class="values-grid">
+    <div class="values-grid values-grid--inverse">
       {{ range .items }}
       <div class="value-card">
         <span class="value-card__number">{{ .number }}</span>
@@ -60,7 +62,7 @@
 
 {{/* Bioconstrucción: mismo formato de párrafo suelto, sin caja verde */}}
 {{ with .Params.lead_bio }}
-<section class="section section--lead">
+<section class="section section--lead section--highlight">
   <div class="container lead">
     {{ . | markdownify }}
   </div>
@@ -69,8 +71,7 @@
 
 {{/* Testimonios */}}
 {{ with .Params.testimonials }}
-{{/* blanca aquí: en esta variante va entre dos secciones crema */}}
-<section class="section section--testimonials section--highlight">
+<section class="section section--testimonials">
   <div class="container">
     <h2>{{ .title | default (i18n "testimonials_title") }}</h2>
     {{ partial "google-reviews.html" $ }}

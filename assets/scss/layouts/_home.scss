@@ -199,26 +199,27 @@
     }
   }
 
+  &__heading {
+    @include desktop { max-width: 22ch; }
+  }
+
   h1 {
     color: $color-white;
     margin: 0;
     text-wrap: balance;
+  }
 
-    @include desktop { max-width: 18ch; }
+  // Blanco sobre el velo (62–78% de negro) = entre 6.2:1 y 11.7:1
+  &__subtitle {
+    margin: $spacing * 1.5 0 0;
+    color: $color-white;
+    font-size: $font-size-lg;
   }
 
   &__action {
     flex-shrink: 0;
 
     @include desktop { text-align: right; }
-  }
-
-  // Pie del botón: blanco sobre el velo al 78% = 11.7:1
-  &__caption {
-    margin: $spacing * 1.5 0 0;
-    color: $color-white;
-    font-size: $font-size-sm;
-    letter-spacing: 0.02em;
   }
 }
 
@@ -249,14 +250,16 @@
 
     p {
       // Escalado por breakpoints, no clamp(): libsass no evalúa rem + vw
-      font-size: 1.35rem;
-      line-height: 1.7;
+      font-size: 1.4rem;
+      line-height: 1.45;
+      // El cuerpo grande necesita el tracking algo más cerrado
+      letter-spacing: -0.01em;
       color: $color-black;
       margin-bottom: $spacing * 3;
       text-wrap: pretty;
 
-      @include tablet  { font-size: 1.55rem; }
-      @include desktop { font-size: 1.75rem; }
+      @include tablet  { font-size: 1.9rem; }
+      @include desktop { font-size: 2.4rem; }
     }
 
     p:last-child { margin-bottom: 0; }
@@ -268,4 +271,17 @@
       color: $color-black;
     }
   }
+}
+
+// Reset de fondo para secciones que en otra página van en blanco.
+// Va al final del archivo a propósito: misma especificidad que
+// .section--values, así que gana por orden de origen.
+.section--on-cream {
+  background-color: $color-cream;
+}
+
+// Sobre crema, las tarjetas de valores se invierten a blanco: crema sobre
+// crema es 1.0:1 y no habría tarjeta ninguna.
+.values-grid--inverse .value-card {
+  background: $color-white;
 }

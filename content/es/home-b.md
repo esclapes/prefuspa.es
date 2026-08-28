@@ -6,10 +6,10 @@ type: page
 _build:
   list: false   # PROTOTIPO: fuera de listados y sitemap. Borrar antes de publicar.
 description: "Construimos casas prefabricadas con madera y paja entre Alicante y Valencia, desde nuestro taller en la Marina Alta. Hogares eficientes, saludables y listos en semanas."
+hero_subtitle: "Tu hogar, hecho de lo que la tierra nos da"
 hero_cta:
   text: "Hablemos de tu proyecto"
   url: "/contacto/"
-  caption: "Madera, paja y cal. Nada más."
 video:
   src: "/images/home/video-prefuspa.mp4"
 lead_intro: |

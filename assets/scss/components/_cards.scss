@@ -71,10 +71,13 @@
   padding: $spacing * 4 $spacing * 3;
   background: $color-cream;
   border-radius: $radius-lg;
-  transition: transform $transition;
+  // Crema sobre blanco son 1.05:1: sin sombra la tarjeta no existe.
+  box-shadow: $shadow;
+  transition: transform $transition, box-shadow $transition;
 
   &:hover {
     transform: translateY(-2px);
+    box-shadow: $shadow-lg;
   }
 
   &__number {
