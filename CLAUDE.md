@@ -69,6 +69,7 @@ Corporate website for PREFUSPA (Prefabricats de fusta i palla) — sustainable p
 ## Guías detalladas
 - `docs/DESIGN.md` — UI: paleta y sus ratios, reglas de contraste, ritmo de fondos, tarjetas, checklist de verificación
 - `docs/CONTENT.md` — contenido: alcance del servicio, geografía, encuadres descartados y por qué, jerga, reglas trilingües
+- `docs/BACKLOG.md` — qué queda por hacer, por qué importa, y las decisiones ya cerradas
 
 ## Design Tokens
 ```scss
@@ -125,10 +126,10 @@ hugo --gc --minify   # Production build (used by Netlify)
 ```
 
 ## Pending Work
-- [ ] Connect domain prefuspa.com to Netlify
-- [ ] Dark variant of logo (current is white on transparent)
-- [ ] Google Reviews widget (need Google Business access → Trustindex)
-- [ ] FAQ page/section
-- [ ] "How We Work" / process section
-- [ ] "About Us" page (team, founder story)
-- [ ] Professional email (info@prefuspa.com instead of gmail)
+Lista completa, priorizada y con el porqué de cada punto: **`docs/BACKLOG.md`**.
+Incluye también las decisiones ya cerradas, para no volver sobre ellas.
+
+Los dos bloqueantes de verdad:
+- [ ] **El contenedor de GTM está vacío**: carga en todas las páginas pero no tiene
+      ninguna etiqueta, así que la analítica no recoge nada. Falta la etiqueta de GA4.
+- [ ] **Sin banner de consentimiento**, exigible en el momento en que entre GA4.
