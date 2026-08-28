@@ -31,6 +31,24 @@ scope:
   cta:
     text: "Conta'ns què tens al cap"
     url: "/ca/contacte/"
+systems:
+  title: "Marc de fusta, mòduls de palla"
+  intro: "Dos sistemes que combinem segons el projecte: un aguanta el pes, l'altre aïlla. En la majoria de cases els fem servir junts."
+  items:
+    - name: "Marc de fusta"
+      image: "/images/services/prefab.webp"
+      alt: "Estructura de fusta d'una casa ja tancada amb taulers, damunt de la seua base de pedra"
+      content: |
+        Una estructura portant de muntants i travessers que forma l'esquelet de la casa. És fusta de boscos gestionats, calculada i tallada al taller peça a peça; arriba a la parcel·la numerada i es munta en dies.
+
+        Com que el pes l'aguanta el marc, l'interior es queda lliure de murs de càrrega: plantes obertes, grans finestrals i lloc per a canviar d'idea més avant.
+    - name: "Mòduls de palla"
+      image: "/images/home/eco-house-2.webp"
+      alt: "Mòdul amb la palla compactada vista entre els muntants de fusta"
+      content: |
+        Panells farcits de palla compactada que es col·loquen entre els muntants. La palla va premsada dins del panell, seca i revestida amb calç: un material dens i continu, no una bala solta.
+
+        És un subproducte agrícola d'ací al costat i aïlla dos o tres vegades més que un mur convencional. En la pràctica: la casa es manté sola quasi tot l'any.
 prefab:
   subtitle: "El teu projecte comença ací"
   title: "Cases prefabricades: la solució intel·ligent"

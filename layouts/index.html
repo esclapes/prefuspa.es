@@ -46,15 +46,17 @@
 <section class="section section--services">
   <div class="container">
     <h2>{{ .title }}</h2>
+    {{ with .intro }}<p class="section__intro">{{ . }}</p>{{ end }}
     <div class="services-grid">
       {{ range .items }}
       <div class="service-card">
-        {{ with .image }}
-        <img src="{{ . }}" alt="" loading="lazy">
+        {{ if .image }}
+        <img src="{{ .image }}" alt="{{ .alt }}" loading="lazy">
         {{ else }}
         <div class="placeholder-image" style="aspect-ratio: 4/3;"></div>
         {{ end }}
         <h3>{{ .name }}</h3>
+        {{ with .teaser }}<p class="service-card__teaser">{{ . }}</p>{{ end }}
       </div>
       {{ end }}
     </div>

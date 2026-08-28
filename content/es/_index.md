@@ -16,14 +16,19 @@ video:
   src: "/images/home/video-prefuspa.mp4"
 services:
   title: "Dos formas de llegar a tu hogar ideal"
+  intro: "Según el proyecto cambia lo que hacemos nosotros y lo que hace el resto del equipo. Aquí va el resumen."
   items:
     - name: "Tiny houses de madera"
+      teaser: "Sin cimentación y sin arquitecto: la hacemos de principio a fin."
       image: "/images/home/render-house.webp"
+      alt: "Tiny house de madera iluminada al anochecer, con las puertas de cristal abiertas al jardín"
     - name: "Viviendas ecológicas de madera"
+      teaser: "Con arquitecto y licencia: hacemos la estructura de madera y los cerramientos."
       image: "/images/services/eco-houses.webp"
+      alt: "Casa de madera en construcción, con la estructura de montantes a la vista"
   cta:
-    text: "Cuéntanos qué tienes en mente"
-    url: "/contacto/"
+    text: "Cómo trabajamos en cada caso"
+    url: "/servicios/"
 sustainability:
   title: "Bioconstrucción: cuando tu casa cuida de ti"
   content: |

@@ -16,14 +16,19 @@ video:
   src: "/images/home/video-prefuspa.mp4"
 services:
   title: "Dos formes d'arribar a la teua llar"
+  intro: "Segons el projecte canvia el que fem nosaltres i el que fa la resta de l'equip. Ací va el resum."
   items:
     - name: "Tiny houses de fusta"
+      teaser: "Sense fonamentació i sense arquitecte: la fem de cap a cap."
       image: "/images/home/render-house.webp"
+      alt: "Tiny house de fusta il·luminada al capvespre, amb les portes de vidre obertes al jardí"
     - name: "Vivendes ecològiques de fusta"
+      teaser: "Amb arquitecte i llicència: fem l'estructura de fusta i els tancaments."
       image: "/images/services/eco-houses.webp"
+      alt: "Casa de fusta en construcció, amb l'estructura de muntants a la vista"
   cta:
-    text: "Parlem? T'ajudem a trobar la millor solució per a tu"
-    url: "/ca/contacte/"
+    text: "Com treballem en cada cas"
+    url: "/ca/serveis/"
 sustainability:
   title: "Bioconstrucció: una llar sana per a viure millor"
   content: |

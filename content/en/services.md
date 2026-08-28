@@ -31,6 +31,24 @@ scope:
   cta:
     text: "Tell us what you have in mind"
     url: "/en/contact/"
+systems:
+  title: "Timber frame, straw modules"
+  intro: "Two systems we combine depending on the project: one carries the load, the other does the insulating. On most houses we use both."
+  items:
+    - name: "Timber frame"
+      image: "/images/services/prefab.webp"
+      alt: "Timber structure of a house already sheathed in board, sitting on its stone base"
+      content: |
+        A load-bearing structure of studs and crossbeams that forms the skeleton of the house. The timber comes from managed forests and is calculated and cut in our workshop piece by piece; it arrives on your plot numbered and goes up in days.
+
+        Because the frame carries the weight, the inside is free of load-bearing walls: open plans, large windows, and room to change your mind later on.
+    - name: "Straw modules"
+      image: "/images/home/eco-house-2.webp"
+      alt: "Module with compressed straw visible between the timber studs"
+      content: |
+        Panels packed with compressed straw that sit between the studs. The straw is pressed inside the panel, kept dry and finished with lime render: a dense, continuous material, not a loose bale.
+
+        It is an agricultural by-product from farms nearby, and it insulates two to three times better than a conventional wall. In practice: the house looks after itself most of the year.
 prefab:
   subtitle: "Your project starts here"
   title: "Prefab homes: faster, smarter, greener"

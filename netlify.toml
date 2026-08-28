@@ -28,3 +28,18 @@
   to = "https://prefuspa.es/:splat"
   status = 301
   force = true
+# Páginas absorbidas por la sección "sistemas constructivos" de /servicios/
+[[redirects]]
+  from = "/distincion-de-prefabricados/"
+  to = "/servicios/"
+  status = 301
+
+[[redirects]]
+  from = "/en/prefab-distinction/"
+  to = "/en/services/"
+  status = 301
+
+[[redirects]]
+  from = "/ca/distincio-de-prefabricats/"
+  to = "/ca/serveis/"
+  status = 301

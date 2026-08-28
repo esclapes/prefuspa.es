@@ -16,14 +16,19 @@ video:
   src: "/images/home/video-prefuspa.mp4"
 services:
   title: "What we build"
+  intro: "What we take on changes with the project — and so does what the rest of the team takes on. Here is the short version."
   items:
     - name: "Timber tiny houses"
+      teaser: "No foundations, no architect: we do the whole thing, start to finish."
       image: "/images/home/render-house.webp"
+      alt: "Timber tiny house lit at dusk, glass doors opening onto the garden"
     - name: "Timber eco homes"
+      teaser: "With an architect and a permit: we do the timber structure and the envelope."
       image: "/images/services/eco-houses.webp"
+      alt: "Timber house under construction with the stud frame exposed"
   cta:
-    text: "Tell us what you have in mind"
-    url: "/en/contact/"
+    text: "How we work on each"
+    url: "/en/services/"
 sustainability:
   title: "Natural building for a healthier home"
   content: |

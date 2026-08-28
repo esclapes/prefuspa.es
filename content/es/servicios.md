@@ -31,6 +31,24 @@ scope:
   cta:
     text: "Cuéntanos qué tienes en mente"
     url: "/contacto/"
+systems:
+  title: "Marco de madera, módulos de paja"
+  intro: "Dos sistemas que combinamos según el proyecto: uno aguanta el peso, el otro aísla. En la mayoría de casas los usamos juntos."
+  items:
+    - name: "Marco de madera"
+      image: "/images/services/prefab.webp"
+      alt: "Estructura de madera de una casa ya cerrada con tableros, sobre su base de piedra"
+      content: |
+        Una estructura portante de montantes y travesaños que forma el esqueleto de la casa. Es madera de bosques gestionados, calculada y cortada en el taller pieza a pieza; llega a la parcela numerada y se monta en días.
+
+        Como el peso lo aguanta el marco, el interior se queda libre de muros de carga: plantas abiertas, grandes ventanales y sitio para cambiar de idea más adelante.
+    - name: "Módulos de paja"
+      image: "/images/home/eco-house-2.webp"
+      alt: "Módulo con la paja compactada vista entre los montantes de madera"
+      content: |
+        Paneles rellenos de paja compactada que se colocan entre los montantes. La paja va prensada dentro del panel, seca y revestida con cal: un material denso y continuo, no un fardo suelto.
+
+        Es un subproducto agrícola de aquí al lado y aísla dos o tres veces más que un muro convencional. En la práctica: la casa se mantiene sola casi todo el año.
 prefab:
   subtitle: "Tu proyecto comienza aquí"
   title: "Prefabricado no significa estándar"
