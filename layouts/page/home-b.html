@@ -65,7 +65,8 @@
 
 {{/* Testimonios */}}
 {{ with .Params.testimonials }}
-<section class="section section--testimonials">
+{{/* blanca aquí: en esta variante va entre dos secciones crema */}}
+<section class="section section--testimonials section--highlight">
   <div class="container">
     <h2>{{ .title | default (i18n "testimonials_title") }}</h2>
     {{ partial "google-reviews.html" $ }}
