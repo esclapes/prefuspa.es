@@ -157,8 +157,17 @@ sola piel, pliega sus propiedades en la clase base en vez de dejar un modificado
 2. **Recorre la secuencia de fondos** de la página completa.
 3. **Comprueba el HTML y el CSS compilados**, no el fuente. Los estilos pueden no llegar y
    la plantilla puede no renderizar la clave del front matter que crees.
-4. **Mata `hugo server` antes de verificar un build de producción.** El servidor de
-   desarrollo escribe salida sin minificar y contamina las comprobaciones sobre `public/`:
-   una página puede parecer vacía solo porque tu grep buscaba la forma minificada.
+4. **Nunca compiles a `public/` con `hugo server` corriendo.** Los dos escriben en el
+   mismo sitio y se pisan, con dos síntomas distintos:
+   - Un `hugo --gc --minify` deja la salida minificada; si luego lees `public/` te
+     encuentras el otro formato y un grep que buscaba `class=x` no encuentra `class="x"`.
+     Parece que una página no renderiza cuando sí lo hace.
+   - Peor: un `rm -rf public` mientras el servidor está vivo borra los assets, y el modo
+     Fast Render solo regenera el HTML que cambió. El sitio queda **sin CSS** hasta que
+     reinicias el servidor.
+
+   Para verificar producción con el servidor levantado, compila a otro sitio:
+   `hugo --gc --minify -d /ruta/temporal`. Y si el CSS desaparece, reinicia el servidor
+   y borra `resources/_gen` antes.
 5. **Comprueba los tres idiomas.** Un cambio de plantilla o de front matter que funciona en
    ES puede no haberse aplicado en EN o CA.
