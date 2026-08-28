@@ -270,8 +270,10 @@
       margin-bottom: $spacing * 3;
       text-wrap: pretty;
 
-      @include tablet  { font-size: 1.5rem; }
-      @include desktop { font-size: 1.8rem; }
+      // 1.8rem ya desde tablet: una ventana de portátil de ~1000px se
+      // queda por debajo del breakpoint de escritorio y no debería ver
+      // un cuerpo distinto del que se ha diseñado.
+      @include tablet { font-size: 1.8rem; }
     }
 
     p:last-child { margin-bottom: 0; }
