@@ -135,26 +135,19 @@
 // values, que es blanca. No lleva regla propia.
 
 // ─────────────────────────────────────────────────────────────────────
-// PROTOTIPO home-b: el vídeo como hero above the fold.
-// Borrar junto con content/es/home-b.md y layouts/page/home-b.html si
-// se descarta la variante.
+// PROTOTIPO home-b. Borrar junto con content/es/home-b.md y
+// layouts/page/home-b.html si se descarta la variante.
 // ─────────────────────────────────────────────────────────────────────
-.hero--video {
-  padding-block: $spacing * 3 $spacing * 6;
-}
 
+// Hero de vídeo a sangre (rompe el container: ocupa todo el viewport de ancho)
 .hero-video {
   position: relative;
-  border-radius: $radius-lg;
+  width: 100%;
+  height: clamp(420px, 68vh, 720px);
   overflow: hidden;
   background: $color-black;
-
-  // El recorte panorámico: el vídeo es 3:2 y aquí se sirve mucho más ancho,
-  // así que cover recorta arriba y abajo en vez de deformar.
-  aspect-ratio: 16 / 10;
-
-  @include tablet  { aspect-ratio: 2 / 1; }
-  @include desktop { aspect-ratio: 21 / 9; }
+  display: flex;
+  align-items: flex-end;
 
   &__media {
     position: absolute;
@@ -165,52 +158,90 @@
     display: block;
   }
 
-  // Velo para que el texto tenga contraste garantizado sobre cualquier
-  // fotograma. Opaco abajo (donde va el texto) y transparente arriba.
+  // Velo: opaco abajo, donde vive el texto; transparente arriba.
+  // Blanco sobre el 78% da 11.7:1 incluso con un fotograma blanco.
   &__scrim {
     position: absolute;
     inset: 0;
     background: linear-gradient(
       to top,
       rgba(0, 0, 0, 0.78) 0%,
-      rgba(0, 0, 0, 0.62) 32%,
+      rgba(0, 0, 0, 0.62) 30%,
       rgba(0, 0, 0, 0.15) 62%,
       rgba(0, 0, 0, 0) 100%
     );
   }
 
   &__content {
-    position: absolute;
-    inset: auto 0 0 0;
-    padding: $spacing * 3;
-    color: $color-white;
+    position: relative;
+    width: 100%;
+    padding-block: $spacing * 5;
+  }
 
-    @include tablet  { padding: $spacing * 5; }
-    @include desktop { padding: $spacing * 6; max-width: 46rem; }
+  // Título a la izquierda, acción a la derecha
+  &__inner {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing * 3;
 
-    h1 {
-      color: $color-white;
-      margin-bottom: $spacing * 1.5;
-      text-wrap: balance;
+    @include desktop {
+      flex-direction: row;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: $spacing * 6;
     }
   }
 
-  &__subtitle {
+  h1 {
     color: $color-white;
-    font-size: $font-size-lg;
-    margin-bottom: $spacing * 3;
-    max-width: 34rem;
+    margin: 0;
+    text-wrap: balance;
+
+    @include desktop { max-width: 18ch; }
+  }
+
+  &__action {
+    flex-shrink: 0;
+
+    @include desktop { text-align: right; }
+  }
+
+  // Pie del botón: blanco sobre el velo al 78% = 11.7:1
+  &__caption {
+    margin: $spacing * 1.5 0 0;
+    color: $color-white;
+    font-size: $font-size-sm;
+    letter-spacing: 0.02em;
   }
 }
 
-// Sin autoplay para quien pide menos movimiento: se congela en el póster
-// y se devuelven los controles.
+// Sin autoplay para quien pide menos movimiento: se queda el póster
 @media (prefers-reduced-motion: reduce) {
-  .hero-video__media {
-    display: none;
-  }
+  .hero-video__media { display: none; }
 
   .hero-video {
     background: $color-black url('/images/home/hero-photo.webp') center / cover no-repeat;
+  }
+}
+
+// Párrafo suelto: sin titular, tipografía grande, medida más ancha que el
+// cuerpo normal para que acompañe al hero de arriba.
+.section--lead {
+  .lead {
+    max-width: 62rem;
+
+    p {
+      // Escalado por breakpoints, no clamp(): libsass no evalúa rem + vw
+      font-size: 1.25rem;
+      line-height: 1.5;
+      color: $color-black;
+      margin-bottom: $spacing * 2;
+      text-wrap: pretty;
+
+      @include tablet  { font-size: 1.4rem; }
+      @include desktop { font-size: 1.6rem; }
+    }
+
+    p:last-child { margin-bottom: 0; }
   }
 }

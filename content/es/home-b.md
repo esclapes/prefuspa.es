@@ -1,44 +1,19 @@
 ---
 title: "Casas de madera y paja entre Alicante y Valencia"
+translationKey: "home-b"
 layout: home-b
 type: page
 _build:
   list: false   # PROTOTIPO: fuera de listados y sitemap. Borrar antes de publicar.
-translationKey: "home-b"
 description: "Construimos casas prefabricadas con madera y paja entre Alicante y Valencia, desde nuestro taller en la Marina Alta. Hogares eficientes, saludables y listos en semanas."
-hero_subtitle: "Tu hogar, hecho de lo que la tierra nos da"
 hero_cta:
   text: "Hablemos de tu proyecto"
   url: "/contacto/"
-intro:
-  title: "Construimos diferente porque vivir bien importa"
-  content: |
-    Hacemos casas con madera y paja. Así de simple y así de revolucionario. Son materiales que llevan siglos demostrando que funcionan, pero ahora los combinamos con ingeniería moderna para crear viviendas que respiran, regulan su temperatura de forma natural y duran generaciones.
-
-    Trabajamos desde nuestro taller en la Vall de Laguar y montamos entre Alicante y Valencia. Si quieres ver cómo se hace —qué ponemos nosotros, qué pone tu arquitecto y en qué plazos—, [te lo contamos en detalle](/servicios/).
+  caption: "Madera, paja y cal. Nada más."
 video:
   src: "/images/home/video-prefuspa.mp4"
-services:
-  title: "Dos formas de llegar a tu hogar ideal"
-  intro: "Según el proyecto cambia lo que hacemos nosotros y lo que hace el resto del equipo. Aquí va el resumen."
-  items:
-    - name: "Tiny houses de madera"
-      teaser: "Sin cimentación y sin arquitecto: la hacemos de principio a fin."
-      image: "/images/home/render-house.webp"
-      alt: "Tiny house de madera iluminada al anochecer, con las puertas de cristal abiertas al jardín"
-    - name: "Viviendas ecológicas de madera"
-      teaser: "Con arquitecto y licencia: hacemos la estructura de madera y los cerramientos."
-      image: "/images/services/eco-houses.webp"
-      alt: "Casa de madera en construcción, con la estructura de montantes a la vista"
-  cta:
-    text: "Cómo trabajamos en cada caso"
-    url: "/servicios/"
-sustainability:
-  title: "Bioconstrucción: cuando tu casa cuida de ti"
-  content: |
-    Una casa de bioconstrucción no es solo una vivienda con materiales naturales. Es un espacio donde el aire que respiras es más limpio, donde las paredes regulan la humedad sin máquinas y donde la temperatura se mantiene estable casi sin consumo energético.
-
-    La madera y la paja son aislantes extraordinarios, transpirables y renovables. No emiten compuestos tóxicos. No generan residuos que tarden siglos en desaparecer. Y crean un ambiente interior que se nota desde el primer momento en que cruzas la puerta. Quien ha vivido en una casa así no vuelve al hormigón.
+lead_intro: |
+  Hacemos casas con madera y paja: materiales que llevan siglos funcionando, combinados con ingeniería moderna para que respiren, regulen su temperatura solas y duren generaciones. Las fabricamos en nuestro taller de la Vall de Laguar y las montamos entre Alicante y Valencia. [Así trabajamos en cada proyecto](/servicios/).
 values:
   title: "Lo que nos mueve cada día"
   items:
@@ -54,6 +29,8 @@ values:
     - number: "4"
       name: "Eficiencia sin renuncias"
       description: "Facturas energéticas mínimas, confort térmico todo el año y un diseño que se adapta a tu forma de vivir. Sin compromisos."
+lead_bio: |
+  Lo que no se ve de una casa así es lo que más se nota. El aire es más limpio porque ningún material suelta tóxicos, las paredes regulan la humedad sin una sola máquina y la temperatura se sostiene casi sin gastar energía. Quien ha vivido en una casa de madera y paja no vuelve al hormigón.
 testimonials:
   title: "Lo que dicen quienes ya viven en sus casas"
 final_cta:
