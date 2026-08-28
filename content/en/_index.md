@@ -2,41 +2,18 @@
 title: "Timber and straw homes, Alicante to Valencia"
 translationKey: "home"
 description: "Prefab eco homes between Alicante and Valencia, on Spain's Mediterranean coast. Sustainable construction with wood and straw, built for the Mediterranean climate."
-hero_subtitle: "Sustainable prefab homes in Spain, designed for the way you want to live"
+hero_subtitle: "Your home, made of what the land gives us"
 hero_cta:
   text: "Let's talk about your project"
   url: "/en/contact/"
-intro:
-  title: "Beautiful homes that happen to be kind to the planet"
-  content: |
-    We build homes with wood and straw — materials that have worked for centuries, now combined with modern engineering to create houses that breathe, regulate their own temperature naturally and last for generations.
-
-    We work out of our own workshop in La Vall de Laguar, in the hills behind Dénia, and we build between Alicante and Valencia. If you want to see how it actually works — what we do, what your architect does and how long it takes — [we explain it here](/en/services/).
+lead_intro: |
+  Materials that have always worked, engineering that has not: houses built to **last generations**.<br>We make them in our own workshop in La Vall de Laguar. [See how we do it](/en/services/).
 video:
   src: "/images/home/video-prefuspa.mp4"
-services:
-  title: "What we build"
-  intro: "What we take on changes with the project — and so does what the rest of the team takes on. Here is the short version."
-  items:
-    - name: "Timber tiny houses"
-      teaser: "No foundations, no architect: we do the whole thing, start to finish."
-      image: "/images/home/render-house.webp"
-      alt: "Timber tiny house lit at dusk, glass doors opening onto the garden"
-    - name: "Timber eco homes"
-      teaser: "With an architect and a permit: we do the timber structure and the envelope."
-      image: "/images/services/eco-houses.webp"
-      alt: "Timber house under construction with the stud frame exposed"
-  cta:
-    text: "How we work on each"
-    url: "/en/services/"
-sustainability:
-  title: "Natural building for a healthier home"
-  content: |
-    Our homes use wood frames, compressed straw insulation and lime renders — all natural, breathable materials that regulate humidity and temperature without mechanical systems working overtime. The indoor air quality is noticeably better from the moment you step inside.
-
-    Straw is one of the best insulating materials available: renewable, locally sourced and capable of thermal performance two to three times better than conventional walls. Combined with responsibly sourced timber, it creates a building envelope that keeps you cool in summer, warm in winter and comfortable all year round.
+lead_bio: |
+  Nobody who has lived in a wood and straw house goes back to concrete.<br>What you cannot see is what you notice most: **clean indoor air with no toxins**, and a house that **regulates humidity and temperature on its own**.
 values:
-  title: "Why families choose PREFUSPA"
+  title: "We build differently because living well matters"
   items:
     - number: "1"
       name: "Healthier living"

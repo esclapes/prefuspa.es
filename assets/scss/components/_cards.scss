@@ -151,6 +151,13 @@
   @include desktop {
     grid-template-columns: repeat(2, 1fr);
   }
+
+  // Proporción fija: si no, cada tarjeta hereda la del archivo y las dos
+  // dejan de alinearse en cuanto se cambia una foto.
+  .service-card img {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+  }
 }
 
 // markdownify no envuelve un párrafo único en <p>: estilar también el contenedor
