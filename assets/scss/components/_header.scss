@@ -9,7 +9,11 @@
 .header-inner {
   @include flex-between;
   padding-block: $spacing * 2;
-  gap: $spacing * 3;
+  gap: $spacing;
+
+  @include tablet {
+    gap: $spacing * 3;
+  }
 
   @include desktop {
     padding-block: $spacing * 2.5;
@@ -21,8 +25,13 @@
   @include focus-visible;
 
   img {
-    height: 44px;
+    display: block;
+    height: 30px;
     width: auto;
+
+    @include tablet {
+      height: 40px;
+    }
 
     @include desktop {
       height: 50px;
@@ -142,7 +151,11 @@
 .header-actions {
   display: flex;
   align-items: center;
-  gap: $spacing * 1.5;
+  gap: $spacing * 0.5;
+
+  @include tablet {
+    gap: $spacing * 1.5;
+  }
 
   .language-switcher {
     .lang-current {
@@ -153,8 +166,13 @@
 }
 
 .header-cta {
-  padding: $spacing * 1.5 $spacing * 3;
+  padding: $spacing $spacing * 1.75;
   font-size: $font-size-sm;
+  white-space: nowrap;
+
+  @include tablet {
+    padding: $spacing * 1.5 $spacing * 3;
+  }
 }
 
 // Footer social icons

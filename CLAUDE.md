@@ -47,7 +47,7 @@ Corporate website for PREFUSPA (Prefabricats de fusta i palla) — sustainable p
 ### Images
 - **Gallery images**: `static/images/gallery/{project-slug}/` — served directly, no Hugo processing
 - **Page images**: `static/images/home/`, `static/images/services/` — served directly
-- **Logo**: `static/img/logo.png` (white on transparent — needs dark variant)
+- **Logo**: `static/img/logo.svg` (horizontal, isotipo palla `#C89A3C` + wordmark Archivo SemiBold terra `#2B2620`), favicon `static/favicon.svg`. Redibujado a partir de la propuesta de el recapte (PDF, sin vectores): sustituir por los originales del brandbook cuando lleguen
 - **OG image**: `static/images/og-default.jpg` (JPG for WhatsApp compatibility)
 - Hugo `resources.Get` does NOT work with webp in our setup — use `static/` instead
 
